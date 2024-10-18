@@ -1,6 +1,6 @@
 # 4 Características del Sistema
 
-## 4.1 ID: HU001 - Inicio de Sesión\
+## 4.1 ID: HU001 - Inicio de Sesión
 
 ### 4.1.1 Descripción y Prioridad
 <p align="justify">
