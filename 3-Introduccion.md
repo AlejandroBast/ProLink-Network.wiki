@@ -66,210 +66,7 @@ Este software está alineado con la estrategia corporativa de crear un ecosistem
 
 El alcance de este documento cubre la primera versión del sistema, que incluye las funciones descritas anteriormente. Actualizaciones o expansiones del producto que incluyan características adicionales se abordarán en documentos futuros de especificación de requisitos.
 
-Requisitos Funcionales
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/qalej/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/qalej/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
-<!--table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
-@page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:"Aptos Narrow", sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
-.xl63
-	{text-align:left;
-	border:.5pt solid windowtext;
-	background:#F2CEEF;
-	mso-pattern:black none;}
-.xl64
-	{color:black;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:#F2CEEF;
-	mso-pattern:black none;}
-.xl65
-	{text-align:left;
-	border:.5pt solid windowtext;
-	background:#C1F0C8;
-	mso-pattern:black none;}
-.xl66
-	{text-align:left;
-	border:.5pt solid windowtext;
-	background:#94DCF8;
-	mso-pattern:black none;}
-.xl67
-	{font-family:Aptos, sans-serif;
-	mso-font-charset:0;
-	text-align:left;
-	vertical-align:middle;
-	border:.5pt solid windowtext;
-	background:#94DCF8;
-	mso-pattern:black none;}
-.xl68
-	{text-align:left;
-	border:.5pt solid windowtext;
-	background:yellow;
-	mso-pattern:black none;}
-.xl69
-	{font-family:Aptos, sans-serif;
-	mso-font-charset:0;
-	text-align:left;
-	vertical-align:middle;
-	border:.5pt solid windowtext;
-	background:yellow;
-	mso-pattern:black none;}
-.xl70
-	{font-weight:700;
-	font-family:"Aptos Narrow";
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:#F2CEEF;
-	mso-pattern:black none;}
-.xl71
-	{font-weight:700;
-	font-family:"Aptos Narrow";
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:#94DCF8;
-	mso-pattern:black none;}
-.xl72
-	{font-family:"Aptos Narrow";
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:#94DCF8;
-	mso-pattern:black none;}
-.xl73
-	{font-weight:700;
-	font-family:Aptos, sans-serif;
-	mso-font-charset:0;
-	text-align:left;
-	vertical-align:middle;
-	border:.5pt solid windowtext;
-	background:#94DCF8;
-	mso-pattern:black none;}
-.xl74
-	{font-weight:700;
-	font-family:"Aptos Narrow";
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:#C1F0C8;
-	mso-pattern:black none;}
-.xl75
-	{font-weight:700;
-	font-family:"Aptos Narrow";
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:yellow;
-	mso-pattern:black none;}
-.xl76
-	{font-weight:700;
-	font-family:Aptos, sans-serif;
-	mso-font-charset:0;
-	text-align:left;
-	vertical-align:middle;
-	border:.5pt solid windowtext;
-	background:yellow;
-	mso-pattern:black none;}
-.xl77
-	{font-weight:700;
-	font-family:"Aptos Narrow";
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:#83CCEB;
-	mso-pattern:black none;}
-.xl78
-	{font-weight:700;
-	font-family:"Aptos Narrow";
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:#44B3E1;
-	mso-pattern:black none;}
-.xl79
-	{font-family:"Aptos Narrow";
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:#44B3E1;
-	mso-pattern:black none;}
-.xl80
-	{background:#44B3E1;
-	mso-pattern:black none;}
-.xl81
-	{text-align:left;
-	border:.5pt solid windowtext;
-	background:#44B3E1;
-	mso-pattern:black none;}
-.xl82
-	{font-weight:700;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:#44B3E1;
-	mso-pattern:black none;}
-.xl83
-	{font-weight:700;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:#F2CEEF;
-	mso-pattern:black none;}
--->
-
-</head>
-
-<body link="#467886" vlink="#96607D">
-
+### Requisitos Funcionales
 
 ID     | DESCRIPCIÓN 
 --     | --
@@ -363,12 +160,26 @@ RQF087 | Los usuarios deben   poder cambiar las opciones de notificación
 RQF088 | permitir a los   usuarios compartir publicaciones en facebook
 RQF089 | permitir a los   usuarios compartir publicaciones en instagram
 
+### Requisitos NO Funcionales
 
 
-</body>
-
-</html>
-
+ID | REQUERIMIENTOS   NO FUNCIONALES | ATRIBUTO DE   CALIDAD
+-- | -- | --
+RQNF001 | Adaptabilidad a   diferentes dispositivos | Compatibilidad
+RQNF002 | Soportabilidad por   crecimiento de usuarios y de datos | Escalabilidad
+RQNF003 | Seguridad de los   datos personales | Seguridad
+RQNF004 | Cumplimiento con   estándares de usabilidad y accesibilidad | Usabilidad
+RQNF005 | Rendimiento y tiempo   de respuesta (Eficiencia de Desempeño) | Rendimiento
+RQNF006 | Compatibilidad con   diferentes navegadores | Compatibilidad
+RQNF007 | Compatibilidad con   diferentes sistemas operativos | Interoperabilidad
+RQNF008 | Integración con   plataformas externas | Interoperabilidad
+RQNF009 | Configuraciones de   privacidad | Seguridad
+RQNF010 | Interoperabilidad de   datos | Interoperabilidad
+RQNF011 | Exportación de   información | Funcionalidad
+RQNF012 | Interfaz   adaptable | Usabilidad
+RQNF013 | Servicios de   Autenticación | Seguridad
+RQNF014 | Integración con la   nube | Escalabilidad
+RQNF015 | Servicios de de   mensajeria entre usuarios o empresas | Usabilidad
 
 # 1.5 Referencias
 
