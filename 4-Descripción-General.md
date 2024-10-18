@@ -38,8 +38,7 @@ ProLink Network está diseñada para varios tipos de usuarios, cada uno con cara
 - **Instituciones Educativas**: Universidades y centros de formación que proporcionan información sobre programas educativos.
  
 /////////////////////AQUI VA LA IMAGEN DEL MAPA DE CLASES SI TUBIERA UNOOOO!!!
-////////////
-////////////
+![Screenshot 2024-10-17 234628](https://github.com/user-attachments/assets/925331d1-609f-45aa-9b3c-2e345dac3590)
 ////////////
 ////////////
 
@@ -54,11 +53,6 @@ ProLink Network está diseñada para varios tipos de usuarios, cada uno con cara
    - **Frecuencia de Uso**: Moderada, utilizan la plataforma principalmente para publicar ofertas de empleo y buscar candidatos.
    - **Conocimientos Técnicos**: Generalmente poseen un nivel intermedio de conocimientos sobre plataformas digitales y reclutamiento.
    - **Objetivos**: Atraer talento, llenar vacantes y gestionar relaciones con candidatos.
-
-3. **Instituciones Educativas**:
-   - **Frecuencia de Uso**: Moderada, interactúan en la plataforma para promocionar programas y conectar con estudiantes.
-   - **Conocimientos Técnicos**: Nivel básico a intermedio en el uso de plataformas digitales.
-   - **Objetivos**: Ofrecer información relevante sobre programas educativos y establecer vínculos con profesionales.
 
 # 2.4 Entorno de Operación
 
@@ -79,30 +73,75 @@ ProLink Network será una plataforma web responsiva, diseñada para operar en un
    - **Safari** (para macOS e iOS, versiones más recientes).
    - **Microsoft Edge** (versiones más recientes).
 
-3. **Arquitectura Backend**:
-   El backend de ProLink Network será alojado en la nube para asegurar escalabilidad y confiabilidad. El sistema estará diseñado con una arquitectura basada en **microservicios**, lo que permitirá distribuir las cargas de trabajo y gestionar múltiples subsistemas de manera eficiente. Utilizará una **base de datos relacional** que garantizará la consistencia de los datos y la facilidad de acceso a información relevante.
 
-4. **Componentes de Software**:
-   - **Base de Datos**: Se utilizará un sistema de bases de datos relacional como **PostgreSQL** o **MySQL** para manejar la información de los usuarios, conexiones y oportunidades laborales de manera eficiente.
-   - **Servicios en la Nube**: La plataforma estará alojada en proveedores de servicios en la nube como **AWS** o **Azure**, garantizando alta disponibilidad, balanceo de carga y escalabilidad automática según el tráfico y uso de la plataforma.
-   - **APIs de Integración**: La plataforma también dependerá de varias APIs de terceros para la autenticación de usuarios , análisis de habilidades y recomendaciones, y otras funcionalidades críticas.
 
-5. **Consideraciones de Rendimiento**:
-   - **Velocidad de Carga**: Se priorizará la velocidad de carga, utilizando técnicas como **caching**, **lazy loading** de componentes y **compresión** de archivos.
-   - **Optimización para Dispositivos Móviles**: Se implementarán principios de **mobile-first design**, garantizando que la plataforma sea completamente usable en pantallas pequeñas, con una interfaz amigable y controles táctiles optimizados.
+# 2.5 Restricciones de Diseño e Implementación
 
-6. **Entorno de Desarrollo**:
-   El equipo de desarrollo utilizará herramientas y entornos modernos, como **Docker** para contenedorización, y sistemas de control de versiones como **Git** para el manejo eficiente del código fuente. Además, se implementarán pruebas automatizadas y continuas (CI/CD) para garantizar la calidad del software.
+El desarrollo de ProLink Network estará sujeto a las siguientes restricciones de diseño e implementación, que influirán en las decisiones técnicas y funcionales del sistema:
 
-7. **Seguridad y Privacidad**:
-   ProLink Network operará bajo estrictos estándares de seguridad, asegurando que todas las interacciones sean seguras:
-   - **Cifrado SSL/TLS**: Toda la comunicación entre el servidor y el cliente será cifrada utilizando protocolos SSL/TLS.
-   - **Cumplimiento con el GDPR**: La plataforma cumplirá con las regulaciones de protección de datos personales, como el **Reglamento General de Protección de Datos (GDPR)** de la Unión Europea, garantizando la privacidad y el manejo seguro de la información de los usuarios.
-   - **Autenticación Multifactor (MFA)**: Se implementarán medidas de seguridad adicionales, como la autenticación multifactor, para proteger las cuentas de los usuarios.
+1. **Políticas Corporativas y Regulaciones**:
+   - **Cumplimiento Legal**: La plataforma deberá cumplir con normativas internacionales de privacidad y protección de datos, como el **GDPR** para usuarios de la Unión Europea y la **CCPA** para usuarios en EE.UU.
+   - **Accesibilidad**: El diseño de la plataforma seguirá las **Pautas de Accesibilidad para el Contenido Web para garantizar accesibilidad a personas con discapacidades
 
-8. **Convivencia con Otros Sistemas**:
-   ProLink Network será compatible con servicios y sistemas externos a través de integraciones API que permitirán:
-   - **Validación de Identidad**: A través de plataformas de autenticación como Google.
-   - **Análisis de Datos**: Servicios de análisis y reportes que proporcionarán métricas de rendimiento a los usuarios y administradores de la plataforma.
+2. **Limitaciones de Hardware**:
+   - **Requerimientos de Almacenamiento y Memoria**: Se optimizarán las operaciones de procesamiento de datos para evitar sobrecargar los servidores en la nube, manteniendo un uso eficiente de recursos.
+   - **Escalabilidad**: Se garantizará la capacidad de escalar los recursos a medida que crezca la base de usuarios.
+
+3. **Interoperabilidad con Otros Sistemas**:
+   - ProLink Network debe integrarse con servicios de autenticación mediante (Google) y sistemas de pago como **PayPal**.
+   - Las **APIs** utilizadas seguirán estándares comunes para facilitar la interoperabilidad.
+
+4. **Tecnologías y Herramientas Específicas**:
+   - **Lenguajes de Programación**: El desarrollo estará basado en **Django** y **Python** para toda la lógica del servidor. Se utilizarán **HTML** y **CSS** para el frontend, garantizando un diseño limpio y eficiente, y **JavaScript** solo si es absolutamente necesario.
+  
+
+5. **Protocolos de Comunicación**:
+   - Toda la comunicación entre el servidor y los clientes será mediante **HTTPS**, garantizando la seguridad de los datos.
+   - Los protocolos utilizados asegurarán **bajas latencias** y alta disponibilidad para las funcionalidades críticas.
+
+6. **Consideraciones de Mantenimiento**:
+   - **Mantenibilidad**: El código seguirá las mejores prácticas de desarrollo, con documentación clara y pruebas automatizadas para asegurar la fácil actualización del sistema.
+   - **Compatibilidad de Versiones**: Se garantizará que las actualizaciones no rompan la compatibilidad con versiones anteriores.
+
+Estas restricciones asegurarán que el desarrollo de ProLink Network cumpla con los requisitos técnicos, legales y de negocio.
+
+
+# 2.6 Documentación del Usuario
+
+La documentación del usuario para ProLink Network incluirá los siguientes componentes:
+
+1. **Manual del Usuario**: Descripción completa de funcionalidades y uso de la plataforma, con ejemplos prácticos.
+
+2. **Guía de Inicio Rápido**: Resumen conciso para nuevos usuarios sobre cómo registrarse y utilizar la plataforma.
+
+3. **Ayuda en Línea**: Sistema de soporte accesible desde la plataforma con artículos, preguntas frecuentes y tutoriales.
+
+4. **Tutoriales en Video**: Videos que guiarán a los usuarios a través de las características clave de la plataforma.
+
+5. **Documentación Técnica**: Información para desarrolladores sobre APIs y pautas de integración.
+
+La documentación estará disponible en formatos digitales accesibles, como PDF y HTML, y se actualizará regularmente para reflejar mejoras en la plataforma.
+
+# 2.7 Suposiciones y Dependencias
+
+Esta sección detalla las suposiciones y dependencias que podrían afectar los requisitos de ProLink Network:
+
+1. **Suposiciones**:
+   - Se asume que los usuarios tendrán acceso a dispositivos con capacidad de navegación por internet y que utilizarán navegadores modernos compatibles con HTML5 y CSS3.
+   - Se presume que los usuarios tienen un nivel básico de habilidades digitales para navegar y utilizar plataformas en línea.
+   - Se asume que los servicios de autenticación de terceros (como Google y LinkedIn) estarán disponibles y operativos para la integración en la plataforma.
+
+2. **Dependencias**:
+   - La implementación de ProLink Network dependerá de la disponibilidad de bibliotecas y herramientas de desarrollo en **Django** y **Python**.
+   - La plataforma requerirá la integración con servicios externos para procesamiento de pagos (Stripe, PayPal) y servicios de autenticación (OAuth).
+   - La funcionalidad de la plataforma dependerá de la infraestructura de servidores y servicios en la nube, asegurando disponibilidad y escalabilidad.
+
+Estas suposiciones y dependencias deben ser revisadas regularmente para garantizar que no afecten el desarrollo y el funcionamiento de ProLink Network.
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////![Screenshot 2024-10-17 234628](https://github.com/user-attachments/assets/8816ef4b-9201-48a4-9ee0-aa50aa17048e)
+
 
 
