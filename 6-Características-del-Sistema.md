@@ -53,3 +53,24 @@ RQF026 | los usuarios   deben poder cambiar su contraseña
 
 ### 4.2.5 Mockup 
 ![hg](https://github.com/user-attachments/assets/816a977e-3379-4ca5-a8d4-30d1f153f7eb)
+
+/////////////////////////////
+
+## 4.3 ID: HU014 - Los usuarios pueden revisar ofertas de empleo
+
+### 4.3.1 Descripción y Prioridad
+Los usuarios deben poder acceder a una sección dedicada donde se muestren todas las ofertas de empleo disponibles puestas por la empresa
+
+### 4.3.2 Secuencia de estimulo/respuesta
+
+
+**Respuesta:** El sistema valida la información y crea el perfil del usuario.
+
+### 4.3.3 Requisitos Funcionales
+RQF065 | los usuarios pueden revisar ofertas de empleos 
+-- | --
+
+### 4.1.4 Historias de Usuario
+**Como** usuario registrado, **quiero** 
+
+### 4.1.5 Mockup 
