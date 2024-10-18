@@ -29,8 +29,6 @@ RQF001 | Los usuarios ya   registrados deben poder iniciar secion con correo ele
 ![Screenshot 2024-10-13 151915](https://github.com/user-attachments/assets/d0f03b8d-4b19-4d50-b9a1-7a05b09abc37)
 
 
-##########################################################################
-
 ## 4.2 ID: HU006 - Cambio de Contraseña 
 
 ### 4.2.1 Descripción y Prioridad
