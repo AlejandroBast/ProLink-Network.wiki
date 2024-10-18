@@ -11,7 +11,7 @@
 * Michael David Lagos Rosero
 * Ronald Felipe Benavides Bastidas
 * Nicolas Alejandro Bastidas Calvache
-*
+* William Dario Inzandara Lagos
 
 **Descripción del Proyecto:**
 <p align="justify">
