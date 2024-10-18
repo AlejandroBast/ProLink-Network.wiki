@@ -1,6 +1,6 @@
 ## 1. **Introducción**
    - [Propósito](3-Introduccion#11-propósito)
-   - [Convenciones del Documento](#12-convenciones-del-documento)
+   - [Convenciones del Documento](4-Introduccion#12-convenciones-del-documento)
    - [Audiencia Destinada y Sugerencias de Lectura](#13-audiencia-destinada-y-sugerencias-de-lectura)
    - [Alcance del Producto](#14-alcance-del-producto)
    - [Referencias](#15-referencias)
