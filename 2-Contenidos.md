@@ -1,11 +1,11 @@
-1. **Introducción**
+## 1. **Introducción**
    - [Propósito](#11-propósito)
    - [Convenciones del Documento](#12-convenciones-del-documento)
    - [Audiencia Destinada y Sugerencias de Lectura](#13-audiencia-destinada-y-sugerencias-de-lectura)
    - [Alcance del Producto](#14-alcance-del-producto)
    - [Referencias](#15-referencias)
 
-2. **Descripción General**
+## 2. **Descripción General**
    - [Perspectiva del Producto](#21-perspectiva-del-producto)
    - [Funciones del Producto](#22-funciones-del-producto)
    - **Clases de Usuarios y Características**
@@ -18,11 +18,11 @@
      - [Supuestos](#271-supuestos)
      - [Dependencias](#272-dependencias)
 
-3. **Requisitos de Interfaz Externa**
+## 3. **Requisitos de Interfaz Externa**
    - [Interfaces de Usuario](#31-interfaces-de-usuario)
    - [Interfaces de Hardware](#32-interfaces-de-hardware)
    - [Interfaces de Software](#33-interfaces-de-software)
    - [Interfaces de Comunicaciones](#34-interfaces-de-comunicaciones)
 
-4. **Características del Sistema**
+## 4. **Características del Sistema**
    - [Resumen de Características del Sistema](#41-resumen-de-características-del-sistema)
