@@ -2,27 +2,27 @@
    - [Propósito](#11-propósito)
    - [Convenciones del Documento](#12-convenciones-del-documento)
    - [Audiencia Destinada y Sugerencias de Lectura](#13-audiencia-destinada-y-sugerencias-de-lectura)
-   - [Product Scope](#14-product-scope)
-   - [References](#15-references)
+   - [Alcance del Producto](#14-alcance-del-producto)
+   - [Referencias](#15-referencias)
 
-2. **Overall Description**
-   - [Product Perspective](#21-product-perspective)
-   - [Product Functions](#22-product-functions)
-   - **User Classes and Characteristics**
-     - [User Classes](#231-user-classes)
-   - [Operating Environment](#24-operating-environment)
-   - **Design and Implementation Constraints**
-     - [Design Constraints](#251-design-constraints)
-   - [User Documentation](#26-user-documentation)
-   - **Assumptions and Dependencies**
-     - [Assumptions](#271-assumptions)
-     - [Dependencies](#272-dependencies)
+2. **Descripción General**
+   - [Perspectiva del Producto](#21-perspectiva-del-producto)
+   - [Funciones del Producto](#22-funciones-del-producto)
+   - **Clases de Usuarios y Características**
+     - [Clases de Usuarios](#231-clases-de-usuarios)
+   - [Entorno de Operación](#24-entorno-de-operación)
+   - **Restricciones de Diseño e Implementación**
+     - [Restricciones de Diseño](#251-restricciones-de-diseño)
+   - [Documentación del Usuario](#26-documentación-del-usuario)
+   - **Supuestos y Dependencias**
+     - [Supuestos](#271-supuestos)
+     - [Dependencias](#272-dependencias)
 
-3. **External Interface Requirements**
-   - [User Interfaces](#31-user-interfaces)
-   - [Hardware Interfaces](#32-hardware-interfaces)
-   - [Software Interfaces](#33-software-interfaces)
-   - [Communications Interfaces](#34-communications-interfaces)
+3. **Requisitos de Interfaz Externa**
+   - [Interfaces de Usuario](#31-interfaces-de-usuario)
+   - [Interfaces de Hardware](#32-interfaces-de-hardware)
+   - [Interfaces de Software](#33-interfaces-de-software)
+   - [Interfaces de Comunicaciones](#34-interfaces-de-comunicaciones)
 
-4. **System Features**
-   - [System Features Overview](#41-system-features-overview)
+4. **Características del Sistema**
+   - [Resumen de Características del Sistema](#41-resumen-de-características-del-sistema)
