@@ -220,6 +220,8 @@ Este documento de especificación de requisitos de software (SRS) hace referenci
 <p align="justify">
 Este documento describe los requisitos generales y específicos de hardware y software necesarios para el desarrollo y despliegue de **ProLink Network**. Incluye detalles sobre los servidores, almacenamiento, y la arquitectura técnica subyacente.  
 </p>
+
+
    - Título: Especificación de Requisitos del Sistema  
    - Versión: 1.1  
    - Fecha: Febrero 2024  
@@ -227,21 +229,29 @@ Este documento describe los requisitos generales y específicos de hardware y so
    - Ubicación: [Enlace a documento interno]  
 
 3. **Normas ISO/IEC 25010:2011**  
+
+
 <p align="justify">
 Este estándar internacional define el modelo de calidad para productos de software, que servirá de referencia para evaluar la calidad del sistema **ProLink Network** en términos de usabilidad, eficiencia, fiabilidad y mantenibilidad.  
 </p>
+
+
    - Título: ISO/IEC 25010:2011 - Sistemas y software de ingeniería: Requisitos de calidad del producto  
    - Ubicación: [ISO - Link oficial]  
 
 4. **Documentación del Proyecto Visión y Alcance**  
-<p align="justify">
+
+
 Documento que describe la visión general del proyecto, los objetivos de negocio y el alcance general de **ProLink Network**. Este documento es una referencia clave para entender los objetivos estratégicos del software.  
-</p>
+
+
    - Título: Visión y Alcance del Proyecto **ProLink Network**  
    - Versión: 1.0  
    - Fecha: Enero 2024  
    - Autor: Gerencia de Producto  
    - Ubicación: [Enlace a documento interno]  
+
 <p align="justify">
 Estas referencias proporcionan el contexto necesario para el desarrollo de **ProLink Network**, asegurando que todos los elementos estén alineados con los estándares y objetivos del proyecto. Se recomienda consultar estos documentos durante el proceso de desarrollo y validación del sistema.
 </p>
+
