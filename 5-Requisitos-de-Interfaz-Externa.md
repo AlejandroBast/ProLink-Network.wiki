@@ -21,6 +21,9 @@ La interfaz de usuario de ProLink Network está diseñada para ser intuitiva y f
     <img src="https://github.com/user-attachments/assets/8ef9b9c5-71ff-43a0-af61-cf472353979d" alt="Imagen 2" width="250">
     <img src="https://github.com/user-attachments/assets/fcb036a4-35a9-4f4e-81da-2f8f6d91cbcc" alt="Imagen 3" width="250">
     <img src="https://github.com/user-attachments/assets/e62d0a18-9138-4db7-8eef-a2392626bfbb" alt="Imagen 4" width="250">
+    <img src="https://github.com/user-attachments/assets/34892bf1-26bc-4cfa-8162-310110bea333" alt="Imagen 4" width="250">
+    <img src="https://github.com/user-attachments/assets/da574630-e59d-404e-8130-a736c996aa78" alt="Imagen 4" width="250">
+    <img src="https://github.com/user-attachments/assets/f137160e-9707-4c66-87a0-092a1dfcbb43" alt="Imagen 4" width="250">
 </p>
 
 # 3.2 Interfaces de Hardware
