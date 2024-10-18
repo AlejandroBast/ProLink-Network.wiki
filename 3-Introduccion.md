@@ -71,9 +71,14 @@ El software tiene como objetivos principales:
 - **Expansión de redes profesionales**: La plataforma permite crear conexiones de calidad, ayudando a los usuarios a ampliar su red de contactos dentro de su industria.
 - **Promoción de perfiles**: Los usuarios pueden destacar sus habilidades y logros a través de recomendaciones y publicaciones, incrementando su visibilidad dentro de la red profesional.
 
+<div style="text-align: justify;">
 Este software está alineado con la estrategia corporativa de crear un ecosistema profesional enfocado en la creación de conexiones laborales de alto valor, diferenciándose de otras plataformas por su enfoque exclusivo en profesionales y oportunidades laborales.
+</div>
 
+<div style="text-align: justify;">
 El alcance de este documento cubre la primera versión del sistema, que incluye las funciones descritas anteriormente. Actualizaciones o expansiones del producto que incluyan características adicionales se abordarán en documentos futuros de especificación de requisitos.
+</div>
+
 
 ### Requisitos Funcionales
 
