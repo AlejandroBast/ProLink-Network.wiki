@@ -56,7 +56,7 @@ Este documento está estructurado para que cada audiencia pueda acceder a las se
 # 1.4 Alcance del Producto
 
 <div style="text-align: justify;">
-El producto descrito en este documento es una aplicación de software diseñada para gestionar una red social profesional llamada **ProLink Network**. El propósito principal de esta plataforma es conectar a profesionales de diversas industrias, permitiéndoles crear perfiles, compartir experiencias laborales, buscar oportunidades de trabajo, y establecer conexiones profesionales significativas.
+El producto descrito en este documento es una aplicación de software diseñada para gestionar una red social profesional llamada ProLink Network. El propósito principal de esta plataforma es conectar a profesionales de diversas industrias, permitiéndoles crear perfiles, compartir experiencias laborales, buscar oportunidades de trabajo, y establecer conexiones profesionales significativas.
 </div>
 
 
