@@ -66,6 +66,310 @@ Este software está alineado con la estrategia corporativa de crear un ecosistem
 
 El alcance de este documento cubre la primera versión del sistema, que incluye las funciones descritas anteriormente. Actualizaciones o expansiones del producto que incluyan características adicionales se abordarán en documentos futuros de especificación de requisitos.
 
+Requisitos Funcionales
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/qalej/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/qalej/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{text-align:left;
+	border:.5pt solid windowtext;
+	background:#F2CEEF;
+	mso-pattern:black none;}
+.xl64
+	{color:black;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:#F2CEEF;
+	mso-pattern:black none;}
+.xl65
+	{text-align:left;
+	border:.5pt solid windowtext;
+	background:#C1F0C8;
+	mso-pattern:black none;}
+.xl66
+	{text-align:left;
+	border:.5pt solid windowtext;
+	background:#94DCF8;
+	mso-pattern:black none;}
+.xl67
+	{font-family:Aptos, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#94DCF8;
+	mso-pattern:black none;}
+.xl68
+	{text-align:left;
+	border:.5pt solid windowtext;
+	background:yellow;
+	mso-pattern:black none;}
+.xl69
+	{font-family:Aptos, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:yellow;
+	mso-pattern:black none;}
+.xl70
+	{font-weight:700;
+	font-family:"Aptos Narrow";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:#F2CEEF;
+	mso-pattern:black none;}
+.xl71
+	{font-weight:700;
+	font-family:"Aptos Narrow";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:#94DCF8;
+	mso-pattern:black none;}
+.xl72
+	{font-family:"Aptos Narrow";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:#94DCF8;
+	mso-pattern:black none;}
+.xl73
+	{font-weight:700;
+	font-family:Aptos, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#94DCF8;
+	mso-pattern:black none;}
+.xl74
+	{font-weight:700;
+	font-family:"Aptos Narrow";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:#C1F0C8;
+	mso-pattern:black none;}
+.xl75
+	{font-weight:700;
+	font-family:"Aptos Narrow";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:yellow;
+	mso-pattern:black none;}
+.xl76
+	{font-weight:700;
+	font-family:Aptos, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:yellow;
+	mso-pattern:black none;}
+.xl77
+	{font-weight:700;
+	font-family:"Aptos Narrow";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:#83CCEB;
+	mso-pattern:black none;}
+.xl78
+	{font-weight:700;
+	font-family:"Aptos Narrow";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:#44B3E1;
+	mso-pattern:black none;}
+.xl79
+	{font-family:"Aptos Narrow";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:#44B3E1;
+	mso-pattern:black none;}
+.xl80
+	{background:#44B3E1;
+	mso-pattern:black none;}
+.xl81
+	{text-align:left;
+	border:.5pt solid windowtext;
+	background:#44B3E1;
+	mso-pattern:black none;}
+.xl82
+	{font-weight:700;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:#44B3E1;
+	mso-pattern:black none;}
+.xl83
+	{font-weight:700;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:#F2CEEF;
+	mso-pattern:black none;}
+-->
+
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+ID     | DESCRIPCIÓN 
+--     | --
+RQF001 | Los usuarios ya   registrados deben poder iniciar secion con correo electronico y contraseña
+RQF002 | Los usuarios ya   registrados deben poder iniciar secion con Google
+RQF003 | Los usuarios ya   registrados deben poder iniciar secion con facebook
+RQF004 | Los usuarios ya   registrados deben poder iniciar secion con instagram
+RQF005 | Los usuarios deben   poder registrarse utilizando su dirección de correo electrónico
+RQF006 | Los usuarios deben   poder registrar una contraseña de mas de 8 caracteres debe incluir un numero,   un mayuscula, y carácter especial
+RQF007 | Los usuarios deben   poder registrar su nombre
+RQF008 | Los usuarios deben   poder registrar un NickName(apodo)
+RQF009 | Los usuarios deben   poder registrar uno o mas numeros telefonicos
+RQF010 | Los usuarios deben   poder registrar su genero
+RQF011 | Los usuarios deben   poder registrar su fecha de nacimiento
+RQF012 | Los usuarios deben   poder registrarse utilizando google
+RQF013 | Los usuarios deben   poder registrarse utilizando facebook
+RQF014 | Los usuarios deben   poder registrarse utilizando instagram
+RQF015 | Debe haber un metodo   de autenticacion de correo electronico
+RQF016 | Debe haber un metodo   de recuperación de contraseñas por medio del correo registrado
+RQF017 | los usuarios deben   poder incluir una direccion de residencia
+RQF018 | los usuarios deben   poder incluir una experiencia laboral
+RQF019 | los usuarios deben   poder incluir una educación
+RQF020 | los usuarios deben   poder incluir habilidades
+RQF021 | los usuarios deben   poder incluir certificaciones
+RQF022 | los usuarios deben   poder cargar de una foto de perfil.
+RQF023 | los usuarios deben   poder cargar un banner personalizado.
+RQF024 | los usuarios deben   poder editar su nombre
+RQF025 | los usuarios deben   poder editar su NickName(apodo)
+RQF026 | los usuarios deben   poder cambiar su contraseña
+RQF027 | los usuarios deben   poder cambiar su correo
+RQF028 | los usuarios deben   poder editar su numero telefonico
+RQF029 | los usuarios deben   poder editar su genero
+RQF030 | los usuarios deben   poder editar su direccion de residencia
+RQF031 | los usuarios deben   poder editar su experiencia laboral
+RQF032 | los usuarios deben   poder editar su educacion
+RQF033 | los usuarios deben   poder editar sus habilidades
+RQF034 | los usuarios deben   poder editar sus certificaciones
+RQF035 | los usuarios deben   poder cambiar su foto de perfil
+RQF036 | los usuarios deben   poder cambiar su banner
+RQF037 | los usuarios deben   poder cargar su curriculum
+RQF038 | Los usuarios deben   poder enviar solicitudes de conexión.
+RQF039 | Los usuarios deben   poder recibir solicitudes de conexión.
+RQF040 | Los usuarios deben   poder aceptar solicitudes de conexiones
+RQF041 | Los usuarios deben   poder rechazar solicitudes de conexiones
+RQF042 | Los usuarios deben   poder eliminar conexiones
+RQF043 | los usuarios deben   póder agregar contactos
+RQF044 | los usuarios deben   poder eliminar contactos
+RQF045 | los usuarios deben   poder bloquear contactos
+RQF046 | los usuarios deben   poder crear un grupo de varios contactos
+RQF047 | Permitir a los   usuarios publicar actualizaciones de estado
+RQF048 | Permitir a los   usuarios compartir publicaciones de otros usuarios
+RQF049 | Permitir a los   usuarios compartir publicaciones de empresas
+RQF050 | permitir a los   usuarios editar las actualizaciones de estado
+RQF051 | Permitir a las   empresas cerrar las ofertas de empleo
+RQF052 | permitir a los   usuarios postularse a las ofertas de empleo
+RQF053 | los usuarios deben   poder eliminar la publicacion de los articulos
+RQF054 | los usuarios deben   poder  editar la publicacion de los   articulos
+RQF055 | Los usuarios deben   poder compartir imágenes
+RQF056 | los usuarios deben   poder compartir videos
+RQF057 | los usuarios deben   poder compartir documentos
+RQF058 | los usuarios pueden   interactuar con las publicaciones con un"me gusta"
+RQF059 | Los usuarios pueden   subir un comentario a una publicacion
+RQF060 | Los usuarios pueden   editar un comentario realizado a una publicacion
+RQF061 | Los usuarios pueden   eliminar comentarios realizados a una publicacion
+RQF062 | los usuarios deben   poder buscar perfiles por medio de un buscador filtrable
+RQF063 | los usuarios pueden   revisar perfiles de otros usuarios
+RQF064 | Los usuarios pueden   revisar a perfiles de empresas
+RQF065 | los usuarios puden   revisar ofertas de empleos
+RQF066 | las empresas pueden   buscar postulantes por medio de un buscador filtrable
+RQF067 | Permitir a las   empresas publicar ofertas de empleo.
+RQF068 | Permitir a Las   empresas editar las ofertas de empleo publicadas
+RQF069 | Permitir a las   empresas eliminar las ofertas de empleo publicadas
+RQF070 | permitir a los   usuarios eliminar las publicaciones de estado
+RQF071 | Los usuarios deben   poder publicar artículos
+RQF072 | permitir a los   usuarios salirse de la postulacion de ofertas de empleo
+RQF073 | perrmitir a las   empresas aceptar un postulado a una oferta de empleo
+RQF074 | permitir a las   empresas eliminar un postulado a una ofeta de empleo
+RQF075 | permitir a los   usuarios enviar mensajes a los demas usuarios
+RQF076 | Permitir a los   usuarios enviar mesajes a las empresas
+RQF077 | Permite a las   empresas enviar mesajes a los postulados
+RQF078 | permite a las   empresas enviar mesajes a los usuarios
+RQF079 | Permite a las   empresas eliminar mensajes
+RQF080 | permite a las   empresas editar los mensajes
+RQF081 | Permite a los   usuarios eliminar mensajes
+RQF082 | Permite a los   usuarios editar mensajes
+RQF083 | Permite a los   usuarios hacer su perfil privado para no lo vea nadie
+RQF084 | Permite a los   usuarios hacer su perfil publico para todos
+RQF085 | Permite a los   usuarios hacer su perfil visible solo para usuarios seleccionados
+RQF086 | Los usuarios deben   poder cambiar el idioma
+RQF087 | Los usuarios deben   poder cambiar las opciones de notificación
+RQF088 | permitir a los   usuarios compartir publicaciones en facebook
+RQF089 | permitir a los   usuarios compartir publicaciones en instagram
+
+
+
+</body>
+
+</html>
+
+
 # 1.5 Referencias
 
 Este documento de especificación de requisitos de software (SRS) hace referencia a los siguientes recursos y documentos externos, los cuales son fundamentales para la comprensión y desarrollo del proyecto **ProLink Network**:
