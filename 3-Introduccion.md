@@ -80,6 +80,7 @@ El alcance de este documento cubre la primera versión del sistema, que incluye 
 </div>
 
 
+
 ### Requisitos Funcionales
 
 ID     | DESCRIPCIÓN 
