@@ -77,3 +77,28 @@ RQF065 | los usuarios pueden revisar ofertas de empleos
 
 ### 4.3.5 Mockup
 ![image](https://github.com/user-attachments/assets/88909d3c-b148-4daa-948e-f7d748a36e02)
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+## 4.4 ID: HU018 - El perfil puede ser privado
+
+### 4.4.1 Descripción y Prioridad
+El sistema permitirá a los usuarios configurar su perfil como privado, lo que restringirá el acceso a su información a otros usuarios de ProLink Network. Esta funcionalidad es de alta prioridad para garantizar que los usuarios tengan control sobre la visibilidad de su información personal y profesional.
+
+### 4.4.2 Secuencia de estimulo/respuesta
+- El usuario accede a la configuración de su perfil.
+- Selecciona la opción para hacer su perfil privado.
+- El sistema cambia el estado del perfil a privado, restringiendo el acceso a la información del perfil para otros usuarios.
+- Si el perfil es privado, solo el propio usuario y ciertos administradores con permisos específicos podrán ver la información completa del perfil.
+- Si el perfil está público, cualquier usuario registrado en ProLink Network podrá visualizar la información del perfil.
+
+
+### 4.4.3 Requisitos Funcionales
+RQF083 | Permite a los   usuarios hacer su perfil privado para no lo vea nadie
+-- | --
+
+### 4.4.4 Historias de Usuario
+**Como** usuario registrado, **quiero** poder hacer mi perfil privado, publico  o solo para mi
+
+### 4.4.5 Mockup
+![image](https://github.com/user-attachments/assets/3c246c1b-55df-47f2-8eac-061bea1efc81)
