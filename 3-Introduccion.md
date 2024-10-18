@@ -202,13 +202,13 @@ RQNF015 | Servicios de de   mensajeria entre usuarios o empresas | Usabilidad
 # 1.5 Referencias
 
 <p align="justify">
-Este documento de especificación de requisitos de software (SRS) hace referencia a los siguientes recursos y documentos externos, los cuales son fundamentales para la comprensión y desarrollo del proyecto **ProLink Network**:
+Este documento de especificación de requisitos de software (SRS) hace referencia a los siguientes recursos y documentos externos, los cuales son fundamentales para la comprensión y desarrollo del proyecto ProLink Network:
 </p>
 
 1. **Guía de Estilo de Interfaz de Usuario**  
   
 <p align="justify">
- Este documento establece las pautas y estándares para el diseño de la interfaz gráfica de usuario (GUI) de la plataforma **ProLink Network**, incluyendo directrices sobre disposición, colores, tipografía y elementos interactivos.  
+ Este documento establece las pautas y estándares para el diseño de la interfaz gráfica de usuario (GUI) de la plataforma ProLink Network, incluyendo directrices sobre disposición, colores, tipografía y elementos interactivos.  
 </p>
    - Título: Guía de Estilo de Interfaz de Usuario  
    - Versión: 2.3  
@@ -218,7 +218,7 @@ Este documento de especificación de requisitos de software (SRS) hace referenci
 
 2. **Especificación de Requisitos del Sistema**  
 <p align="justify">
-Este documento describe los requisitos generales y específicos de hardware y software necesarios para el desarrollo y despliegue de **ProLink Network**. Incluye detalles sobre los servidores, almacenamiento, y la arquitectura técnica subyacente.  
+Este documento describe los requisitos generales y específicos de hardware y software necesarios para el desarrollo y despliegue de ProLink Network. Incluye detalles sobre los servidores, almacenamiento, y la arquitectura técnica subyacente.  
 </p>
 
 
@@ -232,7 +232,7 @@ Este documento describe los requisitos generales y específicos de hardware y so
 
 
 <p align="justify">
-Este estándar internacional define el modelo de calidad para productos de software, que servirá de referencia para evaluar la calidad del sistema **ProLink Network** en términos de usabilidad, eficiencia, fiabilidad y mantenibilidad.  
+Este estándar internacional define el modelo de calidad para productos de software, que servirá de referencia para evaluar la calidad del sistema ProLink Network en términos de usabilidad, eficiencia, fiabilidad y mantenibilidad.  
 </p>
 
 
@@ -241,8 +241,9 @@ Este estándar internacional define el modelo de calidad para productos de softw
 
 4. **Documentación del Proyecto Visión y Alcance**  
 
-
-Documento que describe la visión general del proyecto, los objetivos de negocio y el alcance general de **ProLink Network**. Este documento es una referencia clave para entender los objetivos estratégicos del software.  
+<p align="justify">
+Documento que describe la visión general del proyecto, los objetivos de negocio y el alcance general de ProLink Network. Este documento es una referencia clave para entender los objetivos estratégicos del software.  
+</p>
 
 
    - Título: Visión y Alcance del Proyecto **ProLink Network**  
