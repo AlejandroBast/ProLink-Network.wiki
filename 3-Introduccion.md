@@ -253,6 +253,6 @@ Documento que describe la visión general del proyecto, los objetivos de negocio
    - Ubicación: [Enlace a documento interno]  
 
 <p align="justify">
-Estas referencias proporcionan el contexto necesario para el desarrollo de **ProLink Network**, asegurando que todos los elementos estén alineados con los estándares y objetivos del proyecto. Se recomienda consultar estos documentos durante el proceso de desarrollo y validación del sistema.
+Estas referencias proporcionan el contexto necesario para el desarrollo de ProLink Network, asegurando que todos los elementos estén alineados con los estándares y objetivos del proyecto. Se recomienda consultar estos documentos durante el proceso de desarrollo y validación del sistema.
 </p>
 
