@@ -22,8 +22,36 @@ RQF001 | Los usuarios ya   registrados deben poder iniciar secion con correo ele
 -- | --
 
 ### 4.1.4 Historias de Usuario
-Como **usuario registrado**, quiero poder **iniciar sesión en la plataforma ProLink Network** utilizando mi correo electrónico y contraseña, para acceder a mi cuenta y gestionar mi perfil y oportunidades laborales.
+**Como** usuario registrado, **quiero** poder iniciar sesión en la plataforma ProLink Network utilizando mi correo electrónico y contraseña, para acceder a mi cuenta y gestionar mi perfil y oportunidades laborales.
 
 
 ### 4.1.5 Mockup 
 ![Screenshot 2024-10-13 151915](https://github.com/user-attachments/assets/d0f03b8d-4b19-4d50-b9a1-7a05b09abc37)
+
+
+##########################################################################
+
+## 4.2 ID: HU006 - Cambio de Contraseña 
+
+### 4.2.1 Descripción y Prioridad
+El sistema permitirá a los usuarios registrados cambiar su contraseña actual por una nueva. Esta funcionalidad es de alta prioridad, ya que es esencial para mantener la seguridad de las cuentas de usuario.
+
+
+### 4.2.2 Secuencia de estimulo/respuesta
+**Estimula:** El usuario accede a la página de cambio de contraseña.
+- Introduce su contraseña actual y la nueva contraseña.
+- El sistema valida que la contraseña actual ingresada sea correcta.
+- Si la contraseña actual es válida, el sistema actualiza la contraseña y notifica al usuario con un mensaje de éxito.
+- Si la contraseña actual es incorrecta, el sistema muestra un mensaje de error.
+
+**Respuesta:** Se hace el cambio exitoso de contraseña
+
+### 4.2.3 Requisitos Funcionales
+RQF026 | los usuarios   deben poder cambiar su contraseña
+-- | --
+
+### 4.2.4 Historias de Usuario
+**Como** usuario registrado, **quiero** poder cambiar mi contraseña introduciendo mi contraseña actual
+
+### 4.2.5 Mockup 
+![hg](https://github.com/user-attachments/assets/816a977e-3379-4ca5-a8d4-30d1f153f7eb)
