@@ -5,7 +5,10 @@
 
 # 1.2 Convenciones del Documento
 
+<p align="justify">
 Este documento utiliza las siguientes convenciones para garantizar la claridad y consistencia en la descripción de los requisitos y las historias de usuario:
+</p>
+
 
 - **Requisitos Funcionales**: Los requisitos funcionales se identifican mediante el prefijo **RFN** seguido de un número secuencial. Por ejemplo, **RFN001** hace referencia al primer requisito funcional. Esto permite una fácil identificación y trazabilidad de los requisitos funcionales a lo largo del ciclo de desarrollo.
 
