@@ -141,7 +141,7 @@ Estas suposiciones y dependencias deben ser revisadas regularmente para garantiz
 
 
 
-/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////![Screenshot 2024-10-17 234628](https://github.com/user-attachments/assets/8816ef4b-9201-48a4-9ee0-aa50aa17048e)
+![Screenshot 2024-10-17 234628](https://github.com/user-attachments/assets/8816ef4b-9201-48a4-9ee0-aa50aa17048e)
 
 
 
