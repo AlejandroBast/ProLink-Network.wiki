@@ -37,7 +37,11 @@ ProLink Network es una innovadora red social profesional diseñada para conectar
 
 # 2.3 Clases de Usuarios y Características
 
+<p align="justify">
 ProLink Network está diseñada para varios tipos de usuarios, cada uno con características y necesidades específicas:
+</p>
+
+
 
 - **Profesionales**: Usuarios que buscan empleo o mejorar su red de contactos.
 - **Empresas y Reclutadores**: Representantes de organizaciones que buscan talentos.
@@ -115,7 +119,10 @@ El desarrollo de ProLink Network estará sujeto a las siguientes restricciones d
    - **Mantenibilidad**: El código seguirá las mejores prácticas de desarrollo, con documentación clara y pruebas automatizadas para asegurar la fácil actualización del sistema.
    - **Compatibilidad de Versiones**: Se garantizará que las actualizaciones no rompan la compatibilidad con versiones anteriores.
 
+<p align="justify">
 Estas restricciones asegurarán que el desarrollo de ProLink Network cumpla con los requisitos técnicos, legales y de negocio.
+</p>
+
 
 
 # 2.6 Documentación del Usuario
@@ -132,11 +139,16 @@ La documentación del usuario para ProLink Network incluirá los siguientes comp
 
 5. **Documentación Técnica**: Información para desarrolladores sobre APIs y pautas de integración.
 
+<p align="justify">
 La documentación estará disponible en formatos digitales accesibles, como PDF y HTML, y se actualizará regularmente para reflejar mejoras en la plataforma.
+</p>
+
 
 # 2.7 Suposiciones y Dependencias
 
+<p align="justify">
 Esta sección detalla las suposiciones y dependencias que podrían afectar los requisitos de ProLink Network:
+</p>
 
 1. **Suposiciones**:
    - Se asume que los usuarios tendrán acceso a dispositivos con capacidad de navegación por internet y que utilizarán navegadores modernos compatibles con HTML5 y CSS3.
@@ -148,7 +160,9 @@ Esta sección detalla las suposiciones y dependencias que podrían afectar los r
    - La plataforma requerirá la integración con servicios externos para procesamiento de pagos (Stripe, PayPal) y servicios de autenticación (OAuth).
    - La funcionalidad de la plataforma dependerá de la infraestructura de servidores y servicios en la nube, asegurando disponibilidad y escalabilidad.
 
+<p align="justify">
 Estas suposiciones y dependencias deben ser revisadas regularmente para garantizar que no afecten el desarrollo y el funcionamiento de ProLink Network.
+</p>
 
 
 
