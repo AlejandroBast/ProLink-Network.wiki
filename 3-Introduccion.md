@@ -27,7 +27,10 @@ Estas convenciones ayudan a garantizar que los diferentes tipos de requisitos y 
 
 # 1.3 Audiencia Destinada y Sugerencias de Lectura
 
+<div style="text-align: justify;">
 Este documento está dirigido a una audiencia diversa, que incluye:
+</div>
+
 
 - **Desarrolladores**: Los desarrolladores utilizarán este documento como guía principal para implementar las funcionalidades del sistema. Se recomienda que comiencen leyendo la sección de [Descripción](#2-descripción) y luego procedan a los [Requisitos Funcionales](#requisitos-funcionales) y [Requisitos No Funcionales](#requisitos-no-funcionales), donde se detallan las especificaciones técnicas.
 
@@ -50,7 +53,10 @@ Este documento está estructurado para que cada audiencia pueda acceder a las se
 
 # 1.4 Alcance del Producto
 
+<div style="text-align: justify;">
 El producto descrito en este documento es una aplicación de software diseñada para gestionar una red social profesional llamada **ProLink Network**. El propósito principal de esta plataforma es conectar a profesionales de diversas industrias, permitiéndoles crear perfiles, compartir experiencias laborales, buscar oportunidades de trabajo, y establecer conexiones profesionales significativas.
+</div>
+
 
 El software tiene como objetivos principales:
 
