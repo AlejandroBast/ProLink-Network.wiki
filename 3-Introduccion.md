@@ -27,9 +27,9 @@ Estas convenciones ayudan a garantizar que los diferentes tipos de requisitos y 
 
 # 1.3 Audiencia Destinada y Sugerencias de Lectura
 
-<div style="text-align: justify;">
+<p align="justify">
 Este documento está dirigido a una audiencia diversa, que incluye:
-</div>
+</p>
 
 
 - **Desarrolladores**: Los desarrolladores utilizarán este documento como guía principal para implementar las funcionalidades del sistema. Se recomienda que comiencen leyendo la sección de [Descripción](#2-descripción) y luego procedan a los [Requisitos Funcionales](#requisitos-funcionales) y [Requisitos No Funcionales](#requisitos-no-funcionales), donde se detallan las especificaciones técnicas.
@@ -49,7 +49,9 @@ Este documento está dirigido a una audiencia diversa, que incluye:
 - **Usuarios Finales**: Revisar las [Historias de Usuario](#historias-de-usuario) para comprender la funcionalidad desde una perspectiva de uso.
 - **Testers**: Enfocarse en [Requisitos Funcionales](#requisitos-funcionales) y [Requisitos No Funcionales](#requisitos-no-funcionales) para desarrollar los casos de prueba.
 
+<p align="justify">
 Este documento está estructurado para que cada audiencia pueda acceder a las secciones más relevantes según su rol en el proyecto, facilitando la navegación y comprensión de los requerimientos del sistema.
+</p>
 
 # 1.4 Alcance del Producto
 
