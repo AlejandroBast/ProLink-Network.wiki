@@ -1,8 +1,6 @@
 <h1 align="center">ProLink Network</h1>
 <p align="center">
   <img src="
-![image](https://github.com/user-attachments/assets/850c2910-dc39-47b7-bccd-7e0479bcb7c1)
-" alt="download" />
   <img src="https://github.com/user-attachments/assets/9739443b-107a-455d-b820-e80b33669987" alt="download" />
 </p>
 
