@@ -1,8 +1,12 @@
 # 2.1 Perspectiva del Producto
 
+<p align="justify">
 ProLink Network es una nueva red social profesional diseñada para conectar a usuarios en busca de oportunidades laborales y fomentar el networking en el ámbito profesional. A diferencia de otras plataformas existentes, que suelen abarcar una amplia gama de temas y enfoques, ProLink Network se enfoca exclusivamente en facilitar conexiones significativas entre profesionales y empleadores.
+</p>
 
+<p align="justify">
 Este producto no es un reemplazo de plataformas existentes, sino que busca llenar un vacío en el mercado al proporcionar un entorno dedicado y especializado para el desarrollo de carreras. ProLink Network se desarrollará como un sistema autónomo, pero tendrá la capacidad de integrarse con otras herramientas y aplicaciones relacionadas con el empleo y el desarrollo profesional, como servicios de búsqueda de empleo, plataformas de aprendizaje en línea y sistemas de gestión de recursos humanos.
+</p>
 
 #### Componentes del Sistema
 
@@ -24,7 +28,9 @@ graph TD;
 ```
 
 # 2.2 Funciones del Producto
+<p align="justify">
 ProLink Network es una innovadora red social profesional diseñada para conectar a profesionales en búsqueda de oportunidades laborales con empresas y reclutadores. A diferencia de otras plataformas, ProLink se enfoca exclusivamente en el ámbito profesional, proporcionando un espacio seguro y eficiente para el networking y la colaboración. Este mapa de contexto ilustra los principales actores, funcionalidades y objetivos de ProLink, destacando cómo se interrelacionan para crear un ecosistema que facilite el crecimiento profesional y la búsqueda de empleo.
+</p>
 
 ![Diagrama de Contexto](https://github.com/user-attachments/assets/b8bf910b-1815-44ef-91ce-cbb826b1dd27)
 
@@ -56,7 +62,9 @@ ProLink Network está diseñada para varios tipos de usuarios, cada uno con cara
 
 # 2.4 Entorno de Operación
 
+<p align="justify">
 ProLink Network será una plataforma web responsiva, diseñada para operar en una amplia gama de dispositivos y entornos. El sistema está diseñado para garantizar la máxima accesibilidad y un rendimiento óptimo, independientemente del dispositivo o sistema operativo utilizado.
+</p>
 
 1. **Plataformas de Hardware**:
    - **Dispositivos de Escritorio**: ProLink Network estará optimizada para operar en computadoras de escritorio y portátiles que utilicen los sistemas operativos más comunes, incluyendo:
@@ -67,7 +75,9 @@ ProLink Network será una plataforma web responsiva, diseñada para operar en un
      - **Android**: Compatible con versiones desde Android 9.0 (Pie) en adelante.
 
 2. **Navegadores Web Compatibles**:
-   ProLink Network será una aplicación web optimizada para los navegadores más utilizados, garantizando un funcionamiento fluido en los siguientes:
+<p align="justify"> 
+ProLink Network será una aplicación web optimizada para los navegadores más utilizados, garantizando un funcionamiento fluido en los siguientes:
+</p>
    - **Google Chrome** (versiones más recientes).
    - **Mozilla Firefox** (versiones más recientes).
    - **Safari** (para macOS e iOS, versiones más recientes).
@@ -76,8 +86,10 @@ ProLink Network será una plataforma web responsiva, diseñada para operar en un
 
 
 # 2.5 Restricciones de Diseño e Implementación
-
+<p align="justify">
 El desarrollo de ProLink Network estará sujeto a las siguientes restricciones de diseño e implementación, que influirán en las decisiones técnicas y funcionales del sistema:
+</p>
+
 
 1. **Políticas Corporativas y Regulaciones**:
    - **Cumplimiento Legal**: La plataforma deberá cumplir con normativas internacionales de privacidad y protección de datos, como el **GDPR** para usuarios de la Unión Europea y la **CCPA** para usuarios en EE.UU.
