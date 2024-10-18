@@ -3,7 +3,9 @@
 ## 4.1 ID: HU001 - Inicio de Sesión\
 
 ### 4.1.1 Descripción y Prioridad
+<p align="justify">
 El sistema permitirá a los usuarios registrados iniciar sesión en la plataforma ProLink Network ingresando su dirección de correo electrónico y contraseña. Esta funcionalidad es de alta prioridad, ya que es fundamental para que los usuarios accedan a sus cuentas y gestionen su información profesional.
+</p>
 
 
 ### 4.1.2 Secuencia de estimulo/respuesta
@@ -32,7 +34,9 @@ RQF001 | Los usuarios ya   registrados deben poder iniciar secion con correo ele
 ## 4.2 ID: HU006 - Cambio de Contraseña 
 
 ### 4.2.1 Descripción y Prioridad
+<p align="justify">
 El sistema permitirá a los usuarios registrados cambiar su contraseña actual por una nueva. Esta funcionalidad es de alta prioridad, ya que es esencial para mantener la seguridad de las cuentas de usuario.
+</p>
 
 
 ### 4.2.2 Secuencia de estimulo/respuesta
@@ -58,7 +62,9 @@ RQF026 | los usuarios   deben poder cambiar su contraseña
 ## 4.3 ID: HU014 - Los usuarios pueden revisar ofertas de empleo
 
 ### 4.3.1 Descripción y Prioridad
+<p align="justify">
 El sistema permitirá a los usuarios registrados revisar ofertas de empleo disponibles en ProLink Network. Los usuarios podrán buscar empleos según sus intereses, habilidades y ubicación. Esta funcionalidad es de alta prioridad, ya que facilita a los usuarios el acceso a oportunidades laborales relevantes.
+</p>
 
 ### 4.3.2 Secuencia de estimulo/respuesta
 - El usuario accede a la página de ofertas de empleo.
@@ -69,7 +75,11 @@ El sistema permitirá a los usuarios registrados revisar ofertas de empleo dispo
 
 
 ### 4.3.3 Requisitos Funcionales
-RQF065 | los usuarios pueden revisar ofertas de empleos 
+RQF065 | 
+<p align="justify">
+los usuarios pueden revisar ofertas de empleos 
+</p>
+
 -- | --
 
 ### 4.3.4 Historias de Usuario
@@ -83,7 +93,10 @@ RQF065 | los usuarios pueden revisar ofertas de empleos
 ## 4.4 ID: HU018 - El perfil puede ser privado
 
 ### 4.4.1 Descripción y Prioridad
+<p align="justify">
 El sistema permitirá a los usuarios configurar su perfil como privado, lo que restringirá el acceso a su información a otros usuarios de ProLink Network. Esta funcionalidad es de alta prioridad para garantizar que los usuarios tengan control sobre la visibilidad de su información personal y profesional.
+</p>
+
 
 ### 4.4.2 Secuencia de estimulo/respuesta
 - El usuario accede a la configuración de su perfil.
