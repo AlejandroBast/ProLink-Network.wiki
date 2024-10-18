@@ -47,10 +47,10 @@ ProLink Network está diseñada para varios tipos de usuarios, cada uno con cara
 - **Empresas y Reclutadores**: Representantes de organizaciones que buscan talentos.
 - **Instituciones Educativas**: Universidades y centros de formación que proporcionan información sobre programas educativos.
  
-/////////////////////AQUI VA LA IMAGEN DEL MAPA DE CLASES SI TUBIERA UNOOOO!!!
-![Screenshot 2024-10-17 234628](https://github.com/user-attachments/assets/925331d1-609f-45aa-9b3c-2e345dac3590)
-////////////
-////////////
+
+![Clase UML](https://github.com/user-attachments/assets/2a143908-bda0-4b62-9bd9-c9e5783964bd)
+
+
 
 #### 2.3.1 Características de las Clases de Usuario
 
@@ -82,6 +82,7 @@ ProLink Network será una plataforma web responsiva, diseñada para operar en un
 <p align="justify"> 
 ProLink Network será una aplicación web optimizada para los navegadores más utilizados, garantizando un funcionamiento fluido en los siguientes:
 </p>
+
    - **Google Chrome** (versiones más recientes).
    - **Mozilla Firefox** (versiones más recientes).
    - **Safari** (para macOS e iOS, versiones más recientes).
