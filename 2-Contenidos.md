@@ -19,7 +19,7 @@
    - [Interfaces de Usuario](6-Requisitos-de-Interfaz-Externa#31-interfaces-de-usuario)
    - [Interfaces de Hardware](6-Requisitos-de-Interfaz-Externa#32-interfaces-de-hardware)
    - [Interfaces de Software](6-Requisitos-de-Interfaz-Externa#33-interfaces-de-software)
-   - [Interfaces de Comunicaciones](6-Requisitos-de-Interfaz-Externa#34-interfaces-de-comunicación
+   - [Interfaces de Comunicaciones](6-Requisitos-de-Interfaz-Externa#34-interfaces-de-comunicación)
 
 ## 4. **Características del Sistema**
    - [ID: HU001 - Inicio de Sesión](7-Características-del-Sistema#41-id-hu001---inicio-de-sesión)
