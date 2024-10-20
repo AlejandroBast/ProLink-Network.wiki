@@ -32,8 +32,7 @@ graph TD;
 ProLink Network es una innovadora red social profesional diseñada para conectar a profesionales en búsqueda de oportunidades laborales con empresas y reclutadores. A diferencia de otras plataformas, ProLink se enfoca exclusivamente en el ámbito profesional, proporcionando un espacio seguro y eficiente para el networking y la colaboración. Este mapa de contexto ilustra los principales actores, funcionalidades y objetivos de ProLink, destacando cómo se interrelacionan para crear un ecosistema que facilite el crecimiento profesional y la búsqueda de empleo.
 </p>
 
-![Diagrama de Contexto](https://github.com/user-attachments/assets/b8bf910b-1815-44ef-91ce-cbb826b1dd27)
-
+![diagrama de clases](https://github.com/user-attachments/assets/a21f66d7-3e3e-42b2-8215-48dd61713eac)
 
 # 2.3 Clases de Usuarios y Características
 
