@@ -92,3 +92,7 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 **RQF083**: Permitir a los usuarios hacer su perfil privado para que no lo vea nadie.  
 **RQF084**: Permitir a los usuarios hacer su perfil público para todos.  
 **RQF085**: Permitir a los usuarios hacer su perfil visible solo para usuarios seleccionados.
+## Compatibilidad 
+**RQF088**: Permitir a los usuarios compartir publicaciones en Facebook.  
+**RQF089**: Permitir a los usuarios compartir publicaciones en Instagram.
+ 
