@@ -137,5 +137,7 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 **RQF084**: Los usuarios deben poder hacer su perfil público para todos.  
 **RQF085**: Los usuarios deben poder hacer su perfil visible solo para usuarios seleccionados.  
 **RQF045**: Los usuarios deben poder bloquear contactos.
+## Portabilidad 
+**RQF086**: Los usuarios deben poder cambiar el idioma.
 
 
