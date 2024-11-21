@@ -129,4 +129,6 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 **RQF061**: Los usuarios pueden eliminar comentarios realizados a una publicación.  
 **RQF087**: Los usuarios deben poder cambiar las opciones de notificación.
 
- 
+ ##  Fiabilidad
+**RQF016**: Debe haber un método de recuperación de contraseñas por medio del correo registrado.
+
