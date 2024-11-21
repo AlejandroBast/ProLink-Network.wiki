@@ -142,4 +142,12 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 
 ## 8.3 Escenarios de Calidad
 
+### Tabla de Datos
+
+| *ID:RQNF001*        | *Latencia*  | *Versión*     | *1.0*          |
+|-----------------|--------------|-----------------|----------------|
+| *Fuente: Usuario final*      | *Estímulo:Ingreso al sistema mediante inicio de sesión (usuario y contraseña correctos)
+Respuesta: Acceso permitido con la página principal del usuario cargada correctamente*  | *Artefacto: Sistema*   | *Ambiente: En operación normal*   |
+| *Respuesta*   | *Media de la Respuesta : Menos de 2 segundos* |                 |                |
+
 
