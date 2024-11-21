@@ -132,9 +132,10 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
  ##  Fiabilidad
 **RQF016**: Debe haber un método de recuperación de contraseñas por medio del correo registrado.
 ## Seguridad 
-RQF015: Debe haber un método de autenticación de correo electrónico.
-RQF083: Los usuarios deben poder hacer su perfil privado para que nadie lo vea.
-RQF084: Los usuarios deben poder hacer su perfil público para todos.
-RQF085: Los usuarios deben poder hacer su perfil visible solo para usuarios seleccionados.
-RQF045: Los usuarios deben poder bloquear contactos.
+**RQF015**: Debe haber un método de autenticación de correo electrónico.  
+**RQF083**: Los usuarios deben poder hacer su perfil privado para que nadie lo vea.  
+**RQF084**: Los usuarios deben poder hacer su perfil público para todos.  
+**RQF085**: Los usuarios deben poder hacer su perfil visible solo para usuarios seleccionados.  
+**RQF045**: Los usuarios deben poder bloquear contactos.
+
 
