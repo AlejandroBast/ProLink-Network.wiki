@@ -95,4 +95,38 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 ## Compatibilidad 
 **RQF088**: Permitir a los usuarios compartir publicaciones en Facebook.  
 **RQF089**: Permitir a los usuarios compartir publicaciones en Instagram.
+
+## Usabilidad 
+**RQF006**: Los usuarios deben poder registrar una contraseña de más de 8 caracteres, que incluya un número, una mayúscula y un carácter especial.  
+**RQF007**: Los usuarios deben poder registrar su nombre.  
+**RQF008**: Los usuarios deben poder registrar un NickName (apodo).  
+**RQF009**: Los usuarios deben poder registrar uno o más números telefónicos.  
+**RQF010**: Los usuarios deben poder registrar su género.  
+**RQF011**: Los usuarios deben poder registrar su fecha de nacimiento.  
+**RQF024**: Los usuarios deben poder editar su nombre.  
+**RQF025**: Los usuarios deben poder editar su NickName (apodo).  
+**RQF026**: Los usuarios deben poder cambiar su contraseña.  
+**RQF027**: Los usuarios deben poder cambiar su correo.  
+**RQF028**: Los usuarios deben poder editar su número telefónico.  
+**RQF029**: Los usuarios deben poder editar su género.  
+**RQF030**: Los usuarios deben poder editar su dirección de residencia.  
+**RQF031**: Los usuarios deben poder editar su experiencia laboral.  
+**RQF032**: Los usuarios deben poder editar su educación.  
+**RQF033**: Los usuarios deben poder editar sus habilidades.  
+**RQF034**: Los usuarios deben poder editar sus certificaciones.  
+**RQF035**: Los usuarios deben poder cambiar su foto de perfil.  
+**RQF036**: Los usuarios deben poder cambiar su banner.  
+**RQF047**: Permitir a los usuarios publicar actualizaciones de estado.  
+**RQF048**: Permitir a los usuarios compartir publicaciones de otros usuarios.  
+**RQF049**: Permitir a los usuarios compartir publicaciones de empresas.  
+**RQF050**: Permitir a los usuarios editar las actualizaciones de estado.  
+**RQF055**: Los usuarios deben poder compartir imágenes.  
+**RQF056**: Los usuarios deben poder compartir videos.  
+**RQF057**: Los usuarios deben poder compartir documentos.  
+**RQF058**: Los usuarios pueden interactuar con las publicaciones con un "me gusta".  
+**RQF059**: Los usuarios pueden subir un comentario a una publicación.  
+**RQF060**: Los usuarios pueden editar un comentario realizado a una publicación.  
+**RQF061**: Los usuarios pueden eliminar comentarios realizados a una publicación.  
+**RQF087**: Los usuarios deben poder cambiar las opciones de notificación.
+
  
