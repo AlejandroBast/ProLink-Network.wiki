@@ -30,7 +30,7 @@ Los **requisitos no funcionales** describen las **características de calidad** 
 
 ### Resumen
 En resumen, los requisitos funcionales describen el **qué** del sistema, mientras que los no funcionales definen el **cómo** debe comportarse para cumplir con su propósito de manera efectiva. Ambos son esenciales para un diseño robusto y exitoso.
-## Categoria para atributos de calidad 
+## 8.2 Categoria para atributos de calidad 
 Respecto al siguiente cuadro se clasificaran los requerimientos funcionales 
 ![image](https://github.com/user-attachments/assets/2ed32106-a2a1-4c7e-a213-6e7588767159)
 ## Adecuación Funcional
