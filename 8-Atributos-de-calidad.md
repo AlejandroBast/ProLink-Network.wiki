@@ -1,12 +1,12 @@
-#  8.1.1 Introducción a los atributos de calidad 
+#  8.1 Introducción a los atributos de calidad 
 ***
-## 8.1.2Atributos de calidad 
+## 8.1.Atributos de calidad 
 
 <p align="justify">
 Los atributos de calidad son propiedades o características no funcionales de un sistema que determinan su capacidad para satisfacer las expectativas del usuario y los objetivos del negocio. Estos atributos se centran en aspectos como el rendimiento, la seguridad, la usabilidad, la mantenibilidad, la escalabilidad, la disponibilidad y la confiabilidad, entre otros. Son fundamentales para garantizar que el sistema no solo cumpla con sus funciones principales, sino que también opere de manera eficiente, segura y adaptable a diferentes entornos y necesidades a lo largo del tiempo.
 </p>
 
-## Diferencia entre Requisitos Funcionales y No Funcionales
+## 8.1.2 Diferencia entre Requisitos Funcionales y No Funcionales
 
 Los requisitos de un sistema se dividen en dos categorías principales: **funcionales** y **no funcionales**, cada uno con un propósito distinto.
 
