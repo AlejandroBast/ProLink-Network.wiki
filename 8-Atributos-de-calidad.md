@@ -34,61 +34,61 @@ En resumen, los requisitos funcionales describen el **qué** del sistema, mientr
 Respecto al siguiente cuadro se clasificaran los requerimientos funcionales 
 ![image](https://github.com/user-attachments/assets/2ed32106-a2a1-4c7e-a213-6e7588767159)
 ## Adecuación Funcional
-RQF001: Los usuarios ya registrados deben poder iniciar sesión con correo electrónico y contraseña.
-RQF002: Los usuarios ya registrados deben poder iniciar sesión con Google.
-RQF003: Los usuarios ya registrados deben poder iniciar sesión con Facebook.
-RQF004: Los usuarios ya registrados deben poder iniciar sesión con Instagram.
-RQF005: Los usuarios deben poder registrarse utilizando su dirección de correo electrónico.
-RQF006: Los usuarios deben poder registrar una contraseña de más de 8 caracteres, que incluya un número, una mayúscula y un carácter especial.
-RQF007: Los usuarios deben poder registrar su nombre.
-RQF008: Los usuarios deben poder registrar un NickName (apodo).
-RQF009: Los usuarios deben poder registrar uno o más números telefónicos.
-RQF010: Los usuarios deben poder registrar su género.
-RQF011: Los usuarios deben poder registrar su fecha de nacimiento.
-RQF012: Los usuarios deben poder registrarse utilizando Google.
-RQF013: Los usuarios deben poder registrarse utilizando Facebook.
-RQF014: Los usuarios deben poder registrarse utilizando Instagram.
-RQF017: Los usuarios deben poder incluir una dirección de residencia.
-RQF018: Los usuarios deben poder incluir una experiencia laboral.
-RQF019: Los usuarios deben poder incluir una educación.
-RQF020: Los usuarios deben poder incluir habilidades.
-RQF021: Los usuarios deben poder incluir certificaciones.
-RQF022: Los usuarios deben poder cargar una foto de perfil.
-RQF023: Los usuarios deben poder cargar un banner personalizado.
-RQF038: Los usuarios deben poder enviar solicitudes de conexión.
-RQF039: Los usuarios deben poder recibir solicitudes de conexión.
-RQF040: Los usuarios deben poder aceptar solicitudes de conexión.
-RQF041: Los usuarios deben poder rechazar solicitudes de conexión.
-RQF043: Los usuarios deben poder agregar contactos.
-RQF044: Los usuarios deben poder eliminar contactos.
-RQF045: Los usuarios deben poder bloquear contactos.
-RQF046: Los usuarios deben poder crear un grupo de varios contactos.
-RQF047: Permitir a los usuarios publicar actualizaciones de estado.
-RQF048: Permitir a los usuarios compartir publicaciones de otros usuarios.
-RQF049: Permitir a los usuarios compartir publicaciones de empresas.
-RQF052: Los usuarios deben poder postularse a las ofertas de empleo.
-RQF053: Los usuarios deben poder eliminar la publicación de los artículos.
-RQF054: Los usuarios deben poder editar la publicación de los artículos.
-RQF062: Los usuarios deben poder buscar perfiles por medio de un buscador filtrable.
-RQF063: Los usuarios pueden revisar perfiles de otros usuarios.
-RQF064: Los usuarios pueden revisar perfiles de empresas.
-RQF065: Los usuarios pueden revisar ofertas de empleos.
-RQF067: Las empresas pueden buscar postulantes por medio de un buscador filtrable.
-RQF068: Permitir a las empresas publicar ofertas de empleo.
-RQF069: Permitir a las empresas editar las ofertas de empleo publicadas.
-RQF070: Permitir a los usuarios eliminar las publicaciones de estado.
-RQF071: Los usuarios deben poder publicar artículos.
-RQF072: Permitir a los usuarios salirse de la postulación de ofertas de empleo.
-RQF073: Permitir a las empresas aceptar un postulado a una oferta de empleo.
-RQF074: Permitir a las empresas eliminar un postulado a una oferta de empleo.
-RQF075: Permitir a los usuarios enviar mensajes a los demás usuarios.
-RQF076: Permitir a los usuarios enviar mensajes a las empresas.
-RQF077: Permitir a las empresas enviar mensajes a los postulados.
-RQF078: Permitir a las empresas enviar mensajes a los usuarios.
-RQF079: Permitir a las empresas eliminar mensajes.
-RQF080: Permitir a las empresas editar los mensajes.
-RQF081: Permitir a los usuarios eliminar mensajes.
-RQF082: Permitir a los usuarios editar mensajes.
-RQF083: Permitir a los usuarios hacer su perfil privado para que no lo vea nadie.
-RQF084: Permitir a los usuarios hacer su perfil público para todos.
-RQF085: Permitir a los usuarios hacer su perfil visible solo para usuarios seleccionados.
+**RQF001**: Los usuarios ya registrados deben poder iniciar sesión con correo electrónico y contraseña.  
+**RQF002**: Los usuarios ya registrados deben poder iniciar sesión con Google.  
+**RQF003**: Los usuarios ya registrados deben poder iniciar sesión con Facebook.  
+**RQF004**: Los usuarios ya registrados deben poder iniciar sesión con Instagram.  
+**RQF005**: Los usuarios deben poder registrarse utilizando su dirección de correo electrónico.  
+**RQF006**: Los usuarios deben poder registrar una contraseña de más de 8 caracteres, que incluya un número, una mayúscula y un carácter especial.  
+**RQF007**: Los usuarios deben poder registrar su nombre.  
+**RQF008**: Los usuarios deben poder registrar un NickName (apodo).  
+**RQF009**: Los usuarios deben poder registrar uno o más números telefónicos.  
+**RQF010**: Los usuarios deben poder registrar su género.  
+**RQF011**: Los usuarios deben poder registrar su fecha de nacimiento.  
+**RQF012**: Los usuarios deben poder registrarse utilizando Google.  
+**RQF013**: Los usuarios deben poder registrarse utilizando Facebook.  
+**RQF014**: Los usuarios deben poder registrarse utilizando Instagram.  
+**RQF017**: Los usuarios deben poder incluir una dirección de residencia.  
+**RQF018**: Los usuarios deben poder incluir una experiencia laboral.  
+**RQF019**: Los usuarios deben poder incluir una educación.  
+**RQF020**: Los usuarios deben poder incluir habilidades.  
+**RQF021**: Los usuarios deben poder incluir certificaciones.  
+**RQF022**: Los usuarios deben poder cargar una foto de perfil.  
+**RQF023**: Los usuarios deben poder cargar un banner personalizado.  
+**RQF038**: Los usuarios deben poder enviar solicitudes de conexión.  
+**RQF039**: Los usuarios deben poder recibir solicitudes de conexión.  
+**RQF040**: Los usuarios deben poder aceptar solicitudes de conexión.  
+**RQF041**: Los usuarios deben poder rechazar solicitudes de conexión.  
+**RQF043**: Los usuarios deben poder agregar contactos.  
+**RQF044**: Los usuarios deben poder eliminar contactos.  
+**RQF045**: Los usuarios deben poder bloquear contactos.  
+**RQF046**: Los usuarios deben poder crear un grupo de varios contactos.  
+**RQF047**: Permitir a los usuarios publicar actualizaciones de estado.  
+**RQF048**: Permitir a los usuarios compartir publicaciones de otros usuarios.  
+**RQF049**: Permitir a los usuarios compartir publicaciones de empresas.  
+**RQF052**: Los usuarios deben poder postularse a las ofertas de empleo.  
+**RQF053**: Los usuarios deben poder eliminar la publicación de los artículos.  
+**RQF054**: Los usuarios deben poder editar la publicación de los artículos.  
+**RQF062**: Los usuarios deben poder buscar perfiles por medio de un buscador filtrable.  
+**RQF063**: Los usuarios pueden revisar perfiles de otros usuarios.  
+**RQF064**: Los usuarios pueden revisar perfiles de empresas.  
+**RQF065**: Los usuarios pueden revisar ofertas de empleos.  
+**RQF067**: Las empresas pueden buscar postulantes por medio de un buscador filtrable.  
+**RQF068**: Permitir a las empresas publicar ofertas de empleo.  
+**RQF069**: Permitir a las empresas editar las ofertas de empleo publicadas.  
+**RQF070**: Permitir a los usuarios eliminar las publicaciones de estado.  
+**RQF071**: Los usuarios deben poder publicar artículos.  
+**RQF072**: Permitir a los usuarios salirse de la postulación de ofertas de empleo.  
+**RQF073**: Permitir a las empresas aceptar un postulado a una oferta de empleo.  
+**RQF074**: Permitir a las empresas eliminar un postulado a una oferta de empleo.  
+**RQF075**: Permitir a los usuarios enviar mensajes a los demás usuarios.  
+**RQF076**: Permitir a los usuarios enviar mensajes a las empresas.  
+**RQF077**: Permitir a las empresas enviar mensajes a los postulados.  
+**RQF078**: Permitir a las empresas enviar mensajes a los usuarios.  
+**RQF079**: Permitir a las empresas eliminar mensajes.  
+**RQF080**: Permitir a las empresas editar los mensajes.  
+**RQF081**: Permitir a los usuarios eliminar mensajes.  
+**RQF082**: Permitir a los usuarios editar mensajes.  
+**RQF083**: Permitir a los usuarios hacer su perfil privado para que no lo vea nadie.  
+**RQF084**: Permitir a los usuarios hacer su perfil público para todos.  
+**RQF085**: Permitir a los usuarios hacer su perfil visible solo para usuarios seleccionados.
