@@ -140,4 +140,6 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 ## Portabilidad 
 **RQF086**: Los usuarios deben poder cambiar el idioma.
 
+## 8.3 Escenarios de Calidad
+
 
