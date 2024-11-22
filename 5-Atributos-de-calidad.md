@@ -295,10 +295,10 @@
 ### 5.5.1 Atributos de Calidad
 Los atributos de calidad representan características no funcionales que definen cómo el sistema debe operar, incluyendo aspectos como rendimiento, seguridad, disponibilidad y usabilidad. Estos atributos tienen un impacto significativo en la experiencia del usuario y en el valor que el sistema aporta a los interesados.
 
-## 5.5.2 Diferencias entre Requisitos Funcionales y No Funcionales
+### 5.5.2 Diferencias entre Requisitos Funcionales y No Funcionales
 Los requisitos funcionales especifican las acciones o tareas que el sistema debe realizar, mientras que los atributos de calidad detallan cómo el sistema ejecuta esas funciones. Este enfoque garantiza una experiencia de usuario óptima y una solución sostenible a largo plazo.
 
-## 5.5.4 Categorías de Atributos de Calidad
+### 5.5.3 Categorías de Atributos de Calidad
 El desarrollo de atributos de calidad en el software se estructura en diversas categorías, las cuales se describen en el siguiente esquema.
 
 
@@ -452,7 +452,7 @@ El desarrollo de atributos de calidad en el software se estructura en diversas c
 
 ![image](https://github.com/user-attachments/assets/e336c8bc-95a0-4132-86d2-7c798859297a)
 
-# 5.6 Árbol de utilidad 
+## 5.6 Árbol de utilidad 
 
 [
 ![image](https://github.com/user-attachments/assets/2390f5d7-f694-44da-bdee-44cfe1004128)
