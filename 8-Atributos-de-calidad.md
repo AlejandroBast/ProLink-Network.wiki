@@ -145,6 +145,7 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 ### Compatibilidad
 
 **RQNF001**: Adaptabilidad a diferentes dispositivos 
+
 ![image](https://github.com/user-attachments/assets/cb56d944-6c63-4bb9-a830-4dcc9f85e4d0)
 
 
