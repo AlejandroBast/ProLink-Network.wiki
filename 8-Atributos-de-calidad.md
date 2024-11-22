@@ -188,6 +188,101 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 ![image](https://github.com/user-attachments/assets/2390f5d7-f694-44da-bdee-44cfe1004128)
 ](https://lucid.app/lucidspark/7c72c068-ae89-4e3f-b43a-723b2f9a0f5f/edit?invitationId=inv_992b9337-b3cc-4f84-b0f1-c27c77a385ae&page=0_0#)
 
+## Requerimiento RQNF001 - Adaptabilidad a diferentes dispositivos
+
+| **Requerimiento No.** | **RQNF001**                                   |
+|------------------------|-----------------------------------------------|
+| **Nombre**             | Adaptabilidad a diferentes dispositivos      |
+| **Descripción**        | El sistema debe ser capaz de adaptarse y ser completamente funcional en dispositivos móviles, tabletas y computadoras de escritorio. |
+| **Funcional**          |                                              |
+| **No funcional**       | X                                            |
+| **Regulatorio**        |                                              |
+
+---
+
+## Requerimiento RQNF003 - Seguridad de los datos personales
+
+| **Requerimiento No.** | **RQNF003**                                   |
+|------------------------|-----------------------------------------------|
+| **Nombre**             | Seguridad de los datos personales            |
+| **Descripción**        | El sistema debe garantizar la protección de los datos personales mediante medidas de cifrado y controles de acceso. |
+| **Funcional**          |                                              |
+| **No funcional**       | X                                            |
+| **Regulatorio**        | X                                            |
+
+---
+
+## Requerimiento RQNF004 - Cumplimiento con estándares de usabilidad y accesibilidad
+
+| **Requerimiento No.** | **RQNF004**                                   |
+|------------------------|-----------------------------------------------|
+| **Nombre**             | Cumplimiento con estándares de usabilidad    |
+| **Descripción**        | El sistema debe cumplir con estándares de accesibilidad como WCAG 2.1 para garantizar la usabilidad para personas con discapacidades. |
+| **Funcional**          |                                              |
+| **No funcional**       | X                                            |
+| **Regulatorio**        | X                                            |
+
+---
+
+## Requerimiento RQNF005 - Rendimiento y tiempo de respuesta
+
+| **Requerimiento No.** | **RQNF005**                                   |
+|------------------------|-----------------------------------------------|
+| **Nombre**             | Rendimiento y tiempo de respuesta            |
+| **Descripción**        | El sistema debe responder a las acciones del usuario en un tiempo máximo de 2 segundos bajo condiciones normales de operación. |
+| **Funcional**          |                                              |
+| **No funcional**       | X                                            |
+| **Regulatorio**        |                                              |
+
+---
+
+## Requerimiento RQNF006 - Compatibilidad con diferentes navegadores
+
+| **Requerimiento No.** | **RQNF006**                                   |
+|------------------------|-----------------------------------------------|
+| **Nombre**             | Compatibilidad con diferentes navegadores    |
+| **Descripción**        | El sistema debe ser compatible con navegadores como Chrome, Firefox, Edge y Safari, asegurando la misma funcionalidad. |
+| **Funcional**          |                                              |
+| **No funcional**       | X                                            |
+| **Regulatorio**        |                                              |
+
+---
+
+## Requerimiento RQNF007 - Compatibilidad con diferentes sistemas operativos
+
+| **Requerimiento No.** | **RQNF007**                                   |
+|------------------------|-----------------------------------------------|
+| **Nombre**             | Compatibilidad con diferentes sistemas operativos |
+| **Descripción**        | El sistema debe operar correctamente en sistemas operativos Windows, macOS, Linux, iOS y Android. |
+| **Funcional**          |                                              |
+| **No funcional**       | X                                            |
+| **Regulatorio**        |                                              |
+
+---
+
+## Requerimiento RQNF012 - Interfaz adaptable
+
+| **Requerimiento No.** | **RQNF012**                                   |
+|------------------------|-----------------------------------------------|
+| **Nombre**             | Interfaz adaptable                           |
+| **Descripción**        | La interfaz de usuario debe ajustarse automáticamente a diferentes tamaños de pantalla y resoluciones, ofreciendo una experiencia fluida al usuario. |
+| **Funcional**          |                                              |
+| **No funcional**       | X                                            |
+| **Regulatorio**        |                                              |
+
+---
+
+## Requerimiento RQNF014 - Integración con la nube
+
+| **Requerimiento No.** | **RQNF014**                                   |
+|------------------------|-----------------------------------------------|
+| **Nombre**             | Integración con la nube                      |
+| **Descripción**        | El sistema debe ser capaz de integrarse con servicios de almacenamiento en la nube para garantizar escalabilidad y redundancia de datos. |
+| **Funcional**          |                                              |
+| **No funcional**       | X                                            |
+| **Regulatorio**        |                                              |
+
+
 
 
 
