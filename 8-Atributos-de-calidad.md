@@ -73,9 +73,8 @@
 
 ---
 
-### Requerimiento RQNF014
-
-| *Objetivo de negocio*  | *Integración con la nube (Escalabilidad)*                               |
+### Requerimiento RQNF014| *Objetivo de negocio*  
+| *Integración con la nube (Escalabilidad)*                               |
 |--------------------------|---------------------------------------------------------------------------|
 | *Descripción del objetivo*  | El sistema debe ser capaz de integrarse con plataformas en la nube para almacenamiento y procesamiento de datos escalable. |
 | *Tiempo de cumplimiento*  | 6 meses, con pruebas periódicas de integración y rendimiento. |
