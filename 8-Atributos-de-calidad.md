@@ -158,7 +158,7 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 
 ![image](https://github.com/user-attachments/assets/36d86b30-8ece-4150-bc10-1c3eeeb48ca0)
 
-### Rendimiento 
+### Adecuación funcional  
 
 **RQNF005**:Rendimiento y tiempo de respuesta
 
