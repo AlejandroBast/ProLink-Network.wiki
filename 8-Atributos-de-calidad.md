@@ -184,8 +184,9 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 
 # 8.4 Árbol de utilidad 
 
-https://lucid.app/lucidspark/7c72c068-ae89-4e3f-b43a-723b2f9a0f5f/edit?invitationId=inv_992b9337-b3cc-4f84-b0f1-c27c77a385ae&page=0_0#
-
+[
+![image](https://github.com/user-attachments/assets/2390f5d7-f694-44da-bdee-44cfe1004128)
+](https://lucid.app/lucidspark/7c72c068-ae89-4e3f-b43a-723b2f9a0f5f/edit?invitationId=inv_992b9337-b3cc-4f84-b0f1-c27c77a385ae&page=0_0#)
 
 
 
