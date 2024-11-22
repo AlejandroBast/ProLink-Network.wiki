@@ -148,6 +148,11 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 
 ![image](https://github.com/user-attachments/assets/cb56d944-6c63-4bb9-a830-4dcc9f85e4d0)
 
+**Seguridad**
+
+![image](https://github.com/user-attachments/assets/bfe06d96-2ca7-4314-970d-acdaebfa9c97)
+
+
 
 
 
