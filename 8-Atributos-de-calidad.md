@@ -147,10 +147,22 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 **RQNF001**: Adaptabilidad a diferentes dispositivos 
 
 ![image](https://github.com/user-attachments/assets/cb56d944-6c63-4bb9-a830-4dcc9f85e4d0)
-
-**Seguridad**
+### Seguridad
+**RQNF003**:Seguridad de los datos personales 
 
 ![image](https://github.com/user-attachments/assets/bfe06d96-2ca7-4314-970d-acdaebfa9c97)
+
+### Usabilidad 
+
+**RQNF004**:Cumplimiento con estándares de usabilidad y accesibilidad
+
+![image](https://github.com/user-attachments/assets/36d86b30-8ece-4150-bc10-1c3eeeb48ca0)
+
+### Rendimiento 
+
+**RQNF005**:Rendimiento y tiempo de respuesta
+
+
 
 
 
