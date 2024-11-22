@@ -7,7 +7,7 @@
 |     1.4|22/11/2024|Desarrollo de atributos de calidad|miikeepp|
 |     1.5|22/11/2024|Correciones|AlejandroBast|
 |     1.6|22/11/2024|Correciones|mikeepp|
-|     1.6|22/11/2024|Creaacion de la app,pagina (django,html,css)|mikeepp|
+|     1.6|22/11/2024|Creaacion de la app,pagina (django,html,css)|AlejandroBast|
 
 
 
