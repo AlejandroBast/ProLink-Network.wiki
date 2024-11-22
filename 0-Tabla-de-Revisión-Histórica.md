@@ -5,7 +5,10 @@
 |     1.1|22/11/2024|Modificacion |miikeepp|
 |     1.1|22/11/2024|Creacion del repositorio|miikeepp|
 |     1.1|22/11/2024|Desarrollo de atributos de calidad|miikeepp|
-|     1.1|22/11/2024|Revicion de atributos de calidad|AlejandroBast|
+|     1.1|22/11/2024|Correciones|AlejandroBast|
+|     1.1|22/11/2024|Correciones|mikeepp|
+
+
 
 
 
