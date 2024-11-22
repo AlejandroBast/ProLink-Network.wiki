@@ -164,6 +164,13 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 
 ![image](https://github.com/user-attachments/assets/00ead868-5371-49df-8a7d-9a48447e77c2)
 
+### Compatibilidad
+
+**RQNF006**Compatibilidad con diferentes navegadores 
+
+![image](https://github.com/user-attachments/assets/05d218b7-9a9f-4ff1-bf98-708a060566eb)
+
+
 
 
 
