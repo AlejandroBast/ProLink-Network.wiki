@@ -1,7 +1,6 @@
 #  8.1 Introducción a los atributos de calidad 
 
-
-## Objetivos de negocio 
+## 8.1 Objetivos de negocio 
 
 ### Requerimiento RQNF001
 
@@ -73,14 +72,159 @@
 
 ---
 
-### Requerimiento RQNF014| *Objetivo de negocio*  
-| *Integración con la nube (Escalabilidad)*                               |
+### Requerimiento RQNF014
+
+| *Objetivo de negocio*  | *Integración con la nube (Escalabilidad)*                               |
 |--------------------------|---------------------------------------------------------------------------|
 | *Descripción del objetivo*  | El sistema debe ser capaz de integrarse con plataformas en la nube para almacenamiento y procesamiento de datos escalable. |
 | *Tiempo de cumplimiento*  | 6 meses, con pruebas periódicas de integración y rendimiento. |
 | *Mejora esperada al negocio*  | Aumento en la capacidad operativa, permitiendo un mejor manejo de datos y recursos sin comprometer el rendimiento. |
 
-## 8.5 Requisitos significativos de Arquitectura
+## 8.2 Restricciones de Negocio
+
+### *Restricción de Negocio 1*
+
+| *Descripción de la restricción*      | El sistema debe ser completamente funcional y adaptable a diferentes dispositivos (móviles, tablets, y PCs).    |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de desarrollo y diseño de interfaces.                                                                          |
+| *Justificación para esta restricción* | Asegurar que el sistema sea accesible desde diferentes dispositivos, mejorando la experiencia del usuario y aumentando su alcance. |
+
+---
+
+### *Restricción de Negocio 2*
+
+| *Descripción de la restricción*      | El sistema debe garantizar la protección de los datos personales del usuario mediante el uso de protocolos de seguridad adecuados.   |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de seguridad informática y cumplimiento normativo.                                                              |
+| *Justificación para esta restricción* | Proteger la información personal del usuario y cumplir con las normativas legales de privacidad y seguridad de datos. |
+
+---
+
+### *Restricción de Negocio 3*
+
+| *Descripción de la restricción*      | El sistema debe cumplir con las pautas de usabilidad y accesibilidad para garantizar su uso por un público diverso.    |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de diseño de experiencia de usuario y partes interesadas clave.                                                   |
+| *Justificación para esta restricción* | Mejorar la experiencia de usuario, asegurando que sea fácil de usar por cualquier tipo de usuario, incluyendo aquellos con discapacidades. |
+
+---
+
+### *Restricción de Negocio 4*
+
+| *Descripción de la restricción*      | El sistema debe garantizar tiempos de respuesta rápidos para todas las interacciones del usuario, especialmente en procesos críticos. |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de desarrollo y pruebas de rendimiento.                                                                         |
+| *Justificación para esta restricción* | Minimizar los tiempos de espera y mejorar la eficiencia operativa, asegurando una experiencia de usuario sin interrupciones o retrasos. |
+
+---
+
+### *Restricción de Negocio 5*
+
+| *Descripción de la restricción*      | El sistema debe ser compatible con los principales navegadores web (Chrome, Firefox, Safari, Edge, etc.).        |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de desarrollo frontend.                                                                                          |
+| *Justificación para esta restricción* | Garantizar que el sistema sea accesible y funcional en una variedad de navegadores para maximizar el alcance de usuarios. |
+
+---
+
+### *Restricción de Negocio 6*
+
+| *Descripción de la restricción*      | El sistema debe ser compatible con los principales sistemas operativos (Windows, macOS, Linux, etc.).            |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de desarrollo de software y pruebas.                                                                             |
+| *Justificación para esta restricción* | Asegurar que el sistema sea accesible para usuarios independientemente del sistema operativo que utilicen, mejorando la interoperabilidad. |
+
+---
+
+### *Restricción de Negocio 7*
+
+| *Descripción de la restricción*      | El sistema debe contar con una interfaz que se adapte eficientemente a diferentes tamaños de pantalla y resoluciones. |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de diseño de experiencia de usuario y desarrollo frontend.                                                         |
+| *Justificación para esta restricción* | Asegurar que la interfaz sea amigable y funcional en una amplia variedad de dispositivos y resoluciones, mejorando la usabilidad. |
+
+---
+
+### *Restricción de Negocio 8*
+
+| *Descripción de la restricción*      | El sistema debe ser capaz de integrarse con plataformas en la nube para almacenamiento y procesamiento de datos escalables. |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de desarrollo e infraestructura en la nube.                                                                          |
+| *Justificación para esta restricción* | Proveer un sistema flexible y escalable que permita un crecimiento eficiente y continuo sin comprometer el rendimiento. |
+
+## Restricciones tecnológicas 
+
+### *Restricción Tecnológica 1: Adaptabilidad a Diferentes Dispositivos (Compatibilidad)*
+
+| *Descripción de la restricción*      | El sistema debe ser completamente funcional y adaptable a diferentes dispositivos (móviles, tablets, y PCs).    |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de desarrollo y diseño de interfaces.                                                                          |
+| *Justificación para esta restricción* | Asegurar que el sistema sea accesible desde diferentes dispositivos, mejorando la experiencia del usuario y aumentando su alcance. |
+
+---
+
+### *Restricción Tecnológica 2: Seguridad de los Datos Personales (Seguridad)*
+
+| *Descripción de la restricción*      | El sistema debe garantizar la protección de los datos personales del usuario mediante el uso de protocolos de seguridad adecuados.   |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de seguridad informática y cumplimiento normativo.                                                              |
+| *Justificación para esta restricción* | Proteger la información personal del usuario y cumplir con las normativas legales de privacidad y seguridad de datos. |
+
+---
+
+### *Restricción Tecnológica 3: Cumplimiento con Estándares de Usabilidad y Accesibilidad (Usabilidad)*
+
+| *Descripción de la restricción*      | El sistema debe cumplir con las pautas de usabilidad y accesibilidad para garantizar su uso por un público diverso.    |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de diseño de experiencia de usuario y partes interesadas clave.                                                   |
+| *Justificación para esta restricción* | Mejorar la experiencia de usuario, asegurando que sea fácil de usar por cualquier tipo de usuario, incluyendo aquellos con discapacidades. |
+
+---
+
+### *Restricción Tecnológica 4: Rendimiento y Tiempo de Respuesta (Eficiencia de Desempeño)*
+
+| *Descripción de la restricción*      | El sistema debe garantizar tiempos de respuesta rápidos para todas las interacciones del usuario, especialmente en procesos críticos. |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de desarrollo y pruebas de rendimiento.                                                                         |
+| *Justificación para esta restricción* | Minimizar los tiempos de espera y mejorar la eficiencia operativa, asegurando una experiencia de usuario sin interrupciones o retrasos. |
+
+---
+
+### *Restricción Tecnológica 5: Compatibilidad con Diferentes Navegadores (Compatibilidad)*
+
+| *Descripción de la restricción*      | El sistema debe ser compatible con los principales navegadores web (Chrome, Firefox, Safari, Edge, etc.).        |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de desarrollo frontend.                                                                                          |
+| *Justificación para esta restricción* | Garantizar que el sistema sea accesible y funcional en una variedad de navegadores para maximizar el alcance de usuarios. |
+
+---
+
+### *Restricción Tecnológica 6: Compatibilidad con Diferentes Sistemas Operativos (Interoperabilidad)*
+
+| *Descripción de la restricción*      | El sistema debe ser compatible con los principales sistemas operativos (Windows, macOS, Linux, etc.).            |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de desarrollo de software y pruebas.                                                                             |
+| *Justificación para esta restricción* | Asegurar que el sistema sea accesible para usuarios independientemente del sistema operativo que utilicen, mejorando la interoperabilidad. |
+
+---
+
+### *Restricción Tecnológica 7: Interfaz Adaptable (Usabilidad)*
+
+| *Descripción de la restricción*      | El sistema debe contar con una interfaz que se adapte eficientemente a diferentes tamaños de pantalla y resoluciones. |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de diseño de experiencia de usuario y desarrollo frontend.                                                         |
+| *Justificación para esta restricción* | Asegurar que la interfaz sea amigable y funcional en una amplia variedad de dispositivos y resoluciones, mejorando la usabilidad. |
+
+---
+
+### *Restricción Tecnológica 8: Integración con la Nube (Escalabilidad)*
+
+| *Descripción de la restricción*      | El sistema debe ser capaz de integrarse con plataformas en la nube para almacenamiento y procesamiento de datos escalables. |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Usuario que expresa esta restricción* | Equipo de desarrollo e infraestructura en la nube.                                                                          |
+| *Justificación para esta restricción* | Proveer un sistema flexible y escalable que permita un crecimiento eficiente y continuo sin comprometer el rendimiento. |
+
+## 8.4. Requisitos significativos de Arquitectura  
 
 | *Requerimiento Nro.* | *RQNF001*                          | *Regulatorio* |
 |-------------------------|--------------------------------------|-----------------|
@@ -143,6 +287,8 @@
 | *Nombre*             | Integración con la nube (Escalabilidad) |              |
 | *Descripción*        | El sistema debe integrarse con plataformas en la nube para garantizar la escalabilidad y almacenamiento seguro. | |
 | *Funcional*          |                                      | *No funcional*: X |
+
+
 
 
 <p align="justify">
