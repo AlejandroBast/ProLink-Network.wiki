@@ -176,6 +176,13 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 
 ![image](https://github.com/user-attachments/assets/dbb65be6-3528-434d-b217-d1eb95ab330a)
 
+### Adecuación Funcional
+
+**RQNF012**Interfaz adaptable 
+
+![image](https://github.com/user-attachments/assets/e336c8bc-95a0-4132-86d2-7c798859297a)
+
+
 
 
 
