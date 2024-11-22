@@ -2,6 +2,69 @@
 ***
 ## 8.1.1 Atributos de calidad 
 
+| *Requerimiento Nro.* | *RQNF001*                          | *Regulatorio* |
+|-------------------------|--------------------------------------|-----------------|
+| *Nombre*             | Adaptabilidad a diferentes dispositivos (Compatibilidad) |                 |
+| *Descripción*        | El sistema debe ser compatible con diferentes dispositivos como móviles, tabletas y escritorios. | |
+| *Funcional*          |                                      | *No funcional*: X |
+
+---
+
+| *Requerimiento Nro.* | *RQNF003*                          | *Regulatorio* |
+|-------------------------|--------------------------------------|-----------------|
+| *Nombre*             | Seguridad de los datos personales (Seguridad) |            |
+| *Descripción*        | El sistema debe garantizar la protección de los datos personales del usuario mediante mecanismos avanzados de seguridad. | |
+| *Funcional*          |                                      | *No funcional*: X |
+
+---
+
+| *Requerimiento Nro.* | *RQNF004*                          | *Regulatorio* |
+|-------------------------|--------------------------------------|-----------------|
+| *Nombre*             | Cumplimiento con estándares de usabilidad y accesibilidad (Usabilidad) | |
+| *Descripción*        | El sistema debe cumplir con las normas internacionales de usabilidad y accesibilidad para garantizar la inclusión. | |
+| *Funcional*          |                                      | *No funcional*: X |
+
+---
+
+| *Requerimiento Nro.* | *RQNF005*                          | *Regulatorio* |
+|-------------------------|--------------------------------------|-----------------|
+| *Nombre*             | Rendimiento y tiempo de respuesta (Eficiencia de Desempeño) | |
+| *Descripción*        | El sistema debe tener un tiempo de respuesta menor a 2 segundos bajo condiciones normales de uso. | |
+| *Funcional*          |                                      | *No funcional*: X |
+
+---
+
+| *Requerimiento Nro.* | *RQNF006*                          | *Regulatorio* |
+|-------------------------|--------------------------------------|-----------------|
+| *Nombre*             | Compatibilidad con diferentes navegadores (Compatibilidad) | |
+| *Descripción*        | El sistema debe funcionar correctamente en navegadores como Chrome, Firefox, Edge y Safari. | |
+| *Funcional*          |                                      | *No funcional*: X |
+
+---
+
+| *Requerimiento Nro.* | *RQNF007*                          | *Regulatorio* |
+|-------------------------|--------------------------------------|-----------------|
+| *Nombre*             | Compatibilidad con diferentes sistemas operativos (Interoperabilidad) | |
+| *Descripción*        | El sistema debe ser compatible con sistemas operativos como Windows, macOS, Linux, Android e iOS. | |
+| *Funcional*          |                                      | *No funcional*: X |
+
+---
+
+| *Requerimiento Nro.* | *RQNF012*                          | *Regulatorio* |
+|-------------------------|--------------------------------------|-----------------|
+| *Nombre*             | Interfaz adaptable (Usabilidad)      |                 |
+| *Descripción*        | La interfaz debe ajustarse dinámicamente a diferentes tamaños de pantalla y resoluciones. | |
+| *Funcional*          |                                      | *No funcional*: X |
+
+---
+
+| *Requerimiento Nro.* | *RQNF014*                          | *Regulatorio* |
+|-------------------------|--------------------------------------|-----------------|
+| *Nombre*             | Integración con la nube (Escalabilidad) |              |
+| *Descripción*        | El sistema debe integrarse con plataformas en la nube para garantizar la escalabilidad y almacenamiento seguro. | |
+| *Funcional*          |                                      | *No funcional*: X |
+
+
 <p align="justify">
 Los atributos de calidad son propiedades o características no funcionales de un sistema que determinan su capacidad para satisfacer las expectativas del usuario y los objetivos del negocio. Estos atributos se centran en aspectos como el rendimiento, la seguridad, la usabilidad, la mantenibilidad, la escalabilidad, la disponibilidad y la confiabilidad, entre otros. Son fundamentales para garantizar que el sistema no solo cumpla con sus funciones principales, sino que también opere de manera eficiente, segura y adaptable a diferentes entornos y necesidades a lo largo del tiempo.
 </p>
