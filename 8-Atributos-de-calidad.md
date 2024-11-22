@@ -1,5 +1,86 @@
 #  8.1 Introducción a los atributos de calidad 
-***
+
+
+## Objetivos de negocio 
+
+### Requerimiento RQNF001
+
+| *Objetivo de negocio*  | *Adaptabilidad a diferentes dispositivos (Compatibilidad)*          |
+|--------------------------|-----------------------------------------------------------------------|
+| *Descripción del objetivo*  | El sistema debe ser completamente funcional y adaptable a diferentes dispositivos (móviles, tablets, y PCs).  |
+| *Tiempo de cumplimiento*  | 6 meses, con pruebas periódicas de compatibilidad. |
+| *Mejora esperada al negocio*  | Mejora en la accesibilidad y satisfacción del usuario al permitir el acceso desde diversos dispositivos. |
+
+---
+
+### Requerimiento RQNF003
+
+| *Objetivo de negocio*  | *Seguridad de los datos personales (Seguridad)*                      |
+|--------------------------|------------------------------------------------------------------------|
+| *Descripción del objetivo*  | El sistema debe garantizar la protección de los datos personales del usuario mediante el uso de protocolos de seguridad. |
+| *Tiempo de cumplimiento*  | 6 meses, con auditorías semestrales de seguridad. |
+| *Mejora esperada al negocio*  | Incremento en la confianza de los usuarios, cumpliendo con normativas de protección de datos personales. |
+
+---
+
+### Requerimiento RQNF004
+
+| *Objetivo de negocio*  | *Cumplimiento con estándares de usabilidad y accesibilidad (Usabilidad)* |
+|--------------------------|----------------------------------------------------------------------------|
+| *Descripción del objetivo*  | El sistema debe cumplir con las pautas de usabilidad y accesibilidad para garantizar su uso por un público diverso. |
+| *Tiempo de cumplimiento*  | 4 meses, con pruebas de usabilidad y accesibilidad periódicas. |
+| *Mejora esperada al negocio*  | Mejora en la experiencia del usuario, asegurando que todos los usuarios puedan interactuar con el sistema sin barreras. |
+
+---
+
+### Requerimiento RQNF005
+
+| *Objetivo de negocio*  | *Rendimiento y tiempo de respuesta (Eficiencia de Desempeño)*            |
+|--------------------------|---------------------------------------------------------------------------|
+| *Descripción del objetivo*  | El sistema debe tener tiempos de respuesta rápidos para todas las interacciones del usuario, especialmente en procesos críticos. |
+| *Tiempo de cumplimiento*  | 3 meses, con pruebas de rendimiento periódicas. |
+| *Mejora esperada al negocio*  | Mejora en la satisfacción del usuario al reducir los tiempos de espera y mejorar la eficiencia operativa. |
+
+---
+
+### Requerimiento RQNF006
+
+| *Objetivo de negocio*  | *Compatibilidad con diferentes navegadores (Compatibilidad)*           |
+|--------------------------|---------------------------------------------------------------------------|
+| *Descripción del objetivo*  | El sistema debe ser compatible con los principales navegadores web (Chrome, Firefox, Safari, Edge, etc.). |
+| *Tiempo de cumplimiento*  | 4 meses, con pruebas de compatibilidad en múltiples navegadores. |
+| *Mejora esperada al negocio*  | Mejora en la accesibilidad y la experiencia de usuario al asegurar que el sistema funcione correctamente en diferentes plataformas. |
+
+---
+
+### Requerimiento RQNF007
+
+| *Objetivo de negocio*  | *Compatibilidad con diferentes sistemas operativos (Interoperabilidad)* |
+|--------------------------|----------------------------------------------------------------------------|
+| *Descripción del objetivo*  | El sistema debe ser compatible con los principales sistemas operativos (Windows, macOS, Linux, etc.). |
+| *Tiempo de cumplimiento*  | 4 meses, con pruebas de compatibilidad en distintos sistemas operativos. |
+| *Mejora esperada al negocio*  | Mayor alcance de usuarios y facilidad de acceso al sistema desde diversos entornos operativos. |
+
+---
+
+### Requerimiento RQNF012
+
+| *Objetivo de negocio*  | *Interfaz adaptable (Usabilidad)*                                       |
+|--------------------------|---------------------------------------------------------------------------|
+| *Descripción del objetivo*  | El sistema debe contar con una interfaz que se adapte de manera eficiente a diferentes tamaños de pantalla y resoluciones. |
+| *Tiempo de cumplimiento*  | 5 meses, con evaluaciones de usabilidad durante el desarrollo. |
+| *Mejora esperada al negocio*  | Mejor experiencia de usuario al garantizar que el sistema sea fácil de usar en diversos dispositivos y tamaños de pantalla. |
+
+---
+
+### Requerimiento RQNF014
+
+| *Objetivo de negocio*  | *Integración con la nube (Escalabilidad)*                               |
+|--------------------------|---------------------------------------------------------------------------|
+| *Descripción del objetivo*  | El sistema debe ser capaz de integrarse con plataformas en la nube para almacenamiento y procesamiento de datos escalable. |
+| *Tiempo de cumplimiento*  | 6 meses, con pruebas periódicas de integración y rendimiento. |
+| *Mejora esperada al negocio*  | Aumento en la capacidad operativa, permitiendo un mejor manejo de datos y recursos sin comprometer el rendimiento. |
+
 ## 8.5 Requisitos significativos de Arquitectura
 
 | *Requerimiento Nro.* | *RQNF001*                          | *Regulatorio* |
