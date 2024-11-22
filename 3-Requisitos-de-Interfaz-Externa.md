@@ -30,9 +30,7 @@ La interfaz de usuario de ProLink Network está diseñada para ser intuitiva y f
 
 # 3.2 Interfaces de Hardware
 
-<p align="justify">
-Esta aplicación web no tiene dependencias directas con hardware específico, ya que es una solución completamente basada en la nube. Se ejecuta en servidores remotos y se accede a través de navegadores web en cualquier dispositivo que soporte los navegadores más comunes. Los únicos requisitos de hardware están relacionados con los dispositivos de los usuarios finales, como PCs, laptops o dispositivos móviles que cuenten con conexión a internet y un navegador web moderno compatible.
-</p>
+No aplica
 
 # 3.3 Interfaces de Software
 
