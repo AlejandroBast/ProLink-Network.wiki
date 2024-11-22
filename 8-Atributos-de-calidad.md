@@ -170,6 +170,15 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 
 ![image](https://github.com/user-attachments/assets/05d218b7-9a9f-4ff1-bf98-708a060566eb)
 
+### Interoperabilidad
+
+*RQNF007**:Compatibilidad con diferentes sistemas operativos 
+
+![image](https://github.com/user-attachments/assets/dbb65be6-3528-434d-b217-d1eb95ab330a)
+
+
+
+
 
 
 
