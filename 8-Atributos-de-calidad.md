@@ -158,25 +158,25 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 
 ![image](https://github.com/user-attachments/assets/36d86b30-8ece-4150-bc10-1c3eeeb48ca0)
 
-### Adecuación funcional  
+### Eficiencia de Desempeño  
 
 **RQNF005**:Rendimiento y tiempo de respuesta
 
 ![image](https://github.com/user-attachments/assets/00ead868-5371-49df-8a7d-9a48447e77c2)
 
-### Compatibilidad
+### Interoperabilidad
 
 **RQNF006**Compatibilidad con diferentes navegadores 
 
 ![image](https://github.com/user-attachments/assets/05d218b7-9a9f-4ff1-bf98-708a060566eb)
 
-### Interoperabilidad
+### Usabilidad
 
 **RQNF007**:Compatibilidad con diferentes sistemas operativos 
 
 ![image](https://github.com/user-attachments/assets/dbb65be6-3528-434d-b217-d1eb95ab330a)
 
-### Adecuación Funcional
+### Escalabilidad
 
 **RQNF012**Interfaz adaptable 
 
