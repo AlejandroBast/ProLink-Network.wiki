@@ -162,6 +162,9 @@ Respecto al siguiente cuadro se clasificaran los requerimientos funcionales
 
 **RQNF005**:Rendimiento y tiempo de respuesta
 
+![image](https://github.com/user-attachments/assets/00ead868-5371-49df-8a7d-9a48447e77c2)
+
+
 
 
 
