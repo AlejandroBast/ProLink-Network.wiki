@@ -1,6 +1,6 @@
 #  8.1 Introducción a los atributos de calidad 
 ***
-## 8.1.1 Atributos de calidad 
+## 8.5 Requisitos significativos de Arquitectura
 
 | *Requerimiento Nro.* | *RQNF001*                          | *Regulatorio* |
 |-------------------------|--------------------------------------|-----------------|
