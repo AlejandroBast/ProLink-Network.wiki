@@ -1,6 +1,6 @@
-#  8.1 Introducción a los atributos de calidad 
+#  5.1 Introducción a los atributos de calidad 
 
-## 8.1 Objetivos de negocio 
+## 5.1 Objetivos de negocio 
 
 ### Requerimiento RQNF001
 
